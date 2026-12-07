@@ -780,3 +780,304 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 @media(max-width:780px){
   #modal.chat-modal{box-shadow:0 14px 36px #39434d20}
 }
+
+
+/* Airy product-page layout with soft painterly color fields. */
+:root{
+  --art-sky:#c9e5f1;
+  --art-pool:#9bcbd8;
+  --art-leaf:#d8dfb6;
+  --art-coral:#e9b8a7;
+  --art-ink:#202a32;
+  --art-muted:#727d84;
+}
+body,.app-shell,.main{background:#fbfbfa!important;color:var(--art-ink)}
+.sidebar{
+  background:#fcfcfb;
+  border-color:#e8ebea;
+}
+.topbar{
+  border-bottom-color:#e9ebea;
+}
+.view{padding-top:42px}
+.welcome-row{
+  align-items:flex-end;
+  gap:24px;
+  margin-bottom:30px;
+}
+.welcome-row h1{
+  max-width:760px;
+  margin:13px 0 9px;
+  color:#202a32;
+  font:600 clamp(30px,3.5vw,44px)/1.16 Pretendard,'Noto Sans KR',sans-serif;
+  letter-spacing:-1.8px;
+}
+.welcome-row h1 em{
+  color:#4b8ca9;
+  font-style:normal;
+}
+.welcome-row p{
+  max-width:620px;
+  color:var(--art-muted);
+  font-size:13px;
+  line-height:1.75;
+}
+.eyebrow{color:#899399;letter-spacing:1.5px}
+.quiet-button,.soft-outline,.primary-button,.small-link{
+  border-radius:999px;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.quiet-button,.soft-outline{
+  border-color:#d9e0e1;
+  background:#fff;
+  color:#34424a;
+  padding:11px 16px;
+  font-size:10px;
+}
+.quiet-button:hover,.soft-outline:hover{
+  transform:translateY(-1px);
+  border-color:#b8cdd4;
+  background:#f1f8fa;
+}
+.primary-button,.profile-primary,.modal-submit{
+  border-radius:999px;
+  background:#496e84;
+  color:#fff;
+}
+.daily-card,.daily-prompt-card,.profile-world-card,.village-summary,
+.friend-village-bottom,.village-board,.room-house,.public-thought,
+.friend-thought-card,.upload-card,.social-world,.friend-village-map{
+  border-color:#e5e9e7;
+  border-radius:18px;
+  box-shadow:0 12px 34px #263b4510;
+}
+.daily-card{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse 18% 36% at 100% 0%,#e7d8c866 0 48%,transparent 50%),
+    radial-gradient(ellipse 14% 30% at 0% 100%,#d9e9ef99 0 48%,transparent 50%),
+    #fff;
+  padding:25px 26px 0;
+}
+.daily-card-main,.daily-card-bottom{position:relative;z-index:1}
+.daily-card-main{padding-bottom:22px}
+.daily-thought>p{
+  color:#27343b;
+  font-size:17px;
+  line-height:1.75;
+}
+.thought-label{color:#546b77}
+.thought-meta .tag{
+  border:0;
+  border-radius:999px;
+  background:#e8f1f2;
+  color:#557b85;
+  padding:5px 9px;
+}
+.growth-ring{box-shadow:0 0 0 6px #edf3ee}
+.social-world{
+  height:455px;
+  border-radius:22px;
+  background-color:#eaf3f3;
+  background-image:
+    radial-gradient(ellipse 35% 42% at 14% 78%,#d6e7ceaa 0 46%,transparent 48%),
+    radial-gradient(ellipse 28% 34% at 88% 21%,#d5e8f2aa 0 48%,transparent 50%),
+    radial-gradient(#b6c8c7a0 .7px,transparent .7px);
+  background-size:auto,auto,18px 18px;
+}
+.world-heading{margin-top:38px}
+.world-heading .section-title h2,.section-title h2{
+  color:#283840;
+  font-size:20px;
+  letter-spacing:-.45px;
+}
+.world-heading p,.subtle-count{color:#879197}
+.map-legend{color:#7e8b8d}
+.island{
+  border-color:#ffffffa8;
+  background:#fff9;
+  box-shadow:0 5px 16px #324d4b0d;
+  backdrop-filter:blur(5px);
+}
+.friend-village-map{
+  height:375px;
+  border-radius:22px;
+  background-color:#edf3ec;
+  background-image:
+    radial-gradient(ellipse 22% 38% at 12% 25%,#e9d6c8a0 0 46%,transparent 48%),
+    radial-gradient(ellipse 27% 40% at 88% 82%,#d6e8d2a8 0 47%,transparent 49%),
+    radial-gradient(#b9c9b9a0 .7px,transparent .7px);
+  background-size:auto,auto,18px 18px;
+}
+.village-roads path{stroke:#ffffffa8;stroke-width:15}
+.village-roads path+path{stroke:#ffffff88;stroke-width:10}
+.village-landmark{
+  border-color:#ffffff;
+  background:#fffdf2e8;
+  box-shadow:0 10px 28px #34483a14;
+}
+.village-landmark span{color:#6b9a9b}
+.village-board{
+  border-radius:20px;
+  background:#fff;
+  padding:22px;
+}
+.village-board:before,.village-board:after{
+  display:block;
+  border:0;
+  background:#dceaf2;
+  opacity:.36;
+  width:100px;
+  height:80px;
+  right:4%;
+  top:8%;
+}
+.village-board:after{
+  width:55px;
+  height:65px;
+  right:14%;
+  top:20%;
+  background:#edc9b7;
+  opacity:.25;
+}
+.village-label h3{font-size:16px;color:#273840}
+.village-mark,.summary-icon{
+  width:38px;
+  height:38px;
+  border:0;
+  border-radius:13px;
+  background:#e3eef1;
+  color:#527b87;
+}
+.room-house{
+  min-height:116px;
+  border-radius:15px;
+  background:#fbfcfa;
+}
+.room-house:nth-child(3n+1){background:#fff9f6}
+.room-house:nth-child(3n+2){background:#f6fbfd}
+.room-house:nth-child(3n){background:#f8faf2}
+.room-house:hover{
+  border-color:#cbdce0;
+  box-shadow:0 10px 22px #263b4512;
+}
+.house-illustration{
+  border:0;
+  border-radius:14px;
+  background:#e4eff1;
+}
+.discover-thoughts,.friend-thought-list{gap:14px}
+.public-thought,.friend-thought-card{
+  border-radius:16px;
+  padding:17px;
+  background:#fff;
+}
+.profile-world-card{
+  border-radius:22px;
+  padding:28px;
+  background:
+    radial-gradient(ellipse 24% 42% at 5% 95%,#d9e8ef88 0 45%,transparent 47%),
+    #fff;
+}
+.profile-character{
+  border-radius:18px;
+  background:radial-gradient(ellipse at 50% 56%,#e9e3cf 0 37%,#f4f2e9 38% 62%,transparent 63%);
+}
+.profile-world-info h2{font-size:25px;letter-spacing:-.7px}
+.profile-stats-grid div{
+  border-radius:14px;
+  border-color:#e5e9e7;
+  background:#fff;
+}
+.admin-feature-card,.admin-tool-card{
+  border-radius:18px;
+  border-color:#e5e9e7;
+  background:#fff;
+  box-shadow:0 10px 28px #263b450c;
+}
+.mobile-nav{
+  border-radius:20px 20px 0 0;
+  background:#ffffffed;
+  box-shadow:0 -8px 24px #263b450c;
+  backdrop-filter:blur(16px);
+}
+.modal-backdrop{background:#202c3380;backdrop-filter:blur(10px)}
+.modal{
+  border-radius:22px;
+  box-shadow:0 26px 80px #17262f26;
+}
+.form-input,.form-textarea,.form-select{
+  border-radius:12px;
+}
+.toast{border-radius:999px}
+/* A calm pool-and-cut-paper palette for the conversation room. */
+#modal.chat-modal{
+  border:1px solid #e2e8e7;
+  border-radius:22px;
+  box-shadow:0 26px 75px #253c4524;
+}
+.chat-modal .room-interior{background:#fcfcfa}
+.chat-modal .room-interior-title h2{
+  font:600 25px/1.2 Pretendard,'Noto Sans KR',sans-serif;
+  letter-spacing:-.7px;
+}
+.chat-modal .room-scene{
+  border-radius:18px;
+  background-color:#dcecf0;
+  background-image:
+    radial-gradient(ellipse 32% 45% at 20% 100%,#d9e4b9 0 46%,transparent 48%),
+    radial-gradient(ellipse 24% 35% at 83% 8%,#ecc9b7 0 45%,transparent 47%),
+    radial-gradient(#86b8c455 .8px,transparent .8px);
+  background-size:auto,auto,17px 17px;
+  box-shadow:inset 0 0 0 1px #ffffffaa;
+}
+.chat-modal .room-window{
+  border-color:#d4e2dd;
+  background:linear-gradient(180deg,#a9d9e5 0 55%,#cbd8ad 56%);
+  box-shadow:0 8px 18px #536f7020;
+}
+.chat-modal .room-window:before,.chat-modal .room-window:after{background:#d4e2dd}
+.chat-modal .room-table{
+  border:1px solid #91b8c7;
+  background:#a8cad6;
+  box-shadow:0 7px 0 #91b8c7,0 14px 22px #3856631c;
+  color:#344d59;
+}
+.chat-modal .room-table:before,.chat-modal .room-table:after{background:#b4a99a}
+.chat-modal .room-messages{border-radius:17px}
+.chat-modal .room-compose input{border-radius:999px}
+.chat-modal .room-compose button{
+  border:0;
+  border-radius:999px;
+  background:#496e84;
+  color:white;
+  box-shadow:none;
+}
+.chat-modal .room-compose button:hover{background:#375b70;color:white}
+@media(max-width:1050px){
+  .view{padding-top:32px}
+  .welcome-row h1{font-size:clamp(29px,4.4vw,38px)}
+  .daily-card{padding:20px 20px 0}
+}
+@media(max-width:780px){
+  .view{padding-top:28px}
+  .welcome-row{align-items:flex-start;margin-bottom:22px}
+  .welcome-row h1{font-size:clamp(27px,6.2vw,34px);letter-spacing:-1.15px}
+  .welcome-row p{font-size:12px}
+  .daily-card{padding:15px 13px 0}
+  .social-world{height:390px}
+  .friend-village-map{height:330px}
+  .village-board{padding:17px}
+  .profile-world-card{padding:18px}
+}
+@media(max-width:460px){
+  .view{padding-top:22px}
+  .welcome-row h1{font-size:27px}
+  .welcome-row p{font-size:11px;line-height:1.65}
+  .daily-thought>p{font-size:15px}
+  .social-world{height:350px}
+  .friend-village-map{height:300px}
+  .village-board{padding:14px}
+  .chat-modal .room-interior-title h2{font-size:21px}
+}
