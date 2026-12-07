@@ -1394,3 +1394,356 @@ body,.app-shell,.main{background:var(--cut-paper)!important;color:var(--cut-ink)
   .social-world,.friend-village-map{box-shadow:4px 4px 0 #252622}
   .village-board{box-shadow:3px 3px 0 #252622}
 }
+
+
+/* Cool monochrome Y2K editorial redesign. */
+:root{
+  --mono-ink:#1b2025;
+  --mono-text:#3f474e;
+  --mono-muted:#7d8790;
+  --mono-line:#e0e5e9;
+  --mono-paper:#f4f6f8;
+  --mono-white:#fbfcfd;
+  --mono-denim:#a9bfce;
+  --mono-blue:#718fa4;
+}
+body,.app-shell,.main{
+  background:var(--mono-paper)!important;
+  color:var(--mono-ink);
+}
+.sidebar,.topbar{
+  background:#f8f9fa;
+  border-color:var(--mono-line);
+}
+.sidebar{box-shadow:1px 0 0 #fff}
+.brand{color:#222a30}
+.brand-mark{
+  border:1px solid #d7e0e6;
+  border-radius:11px;
+  background:linear-gradient(145deg,#d9e1e7,#aebfca);
+  color:#29343c;
+}
+.world-chip,.profile-mini{background:#f1f4f6;border-color:#e1e6e9}
+.nav-item{color:#68737b}
+.nav-item.active{color:#25333d}
+.nav-item.active:before{background:#9fb5c4!important}
+.view{padding-top:38px}
+.welcome-row{margin-bottom:28px}
+.welcome-row h1{
+  color:#171d21;
+  font:600 clamp(30px,3.2vw,41px)/1.18 Pretendard,'Noto Sans KR',sans-serif;
+  letter-spacing:-1.5px;
+}
+.welcome-row h1 em{color:#718fa4}
+.welcome-row p{color:var(--mono-muted);font-size:12px;line-height:1.8}
+.eyebrow{color:#88939a;letter-spacing:1.6px}
+.eyebrow-line{background:#cfd7dc}
+.quiet-button,.soft-outline,.primary-button,.profile-primary,
+.profile-secondary,.modal-submit,.small-link,.admin-toggle{
+  border-radius:999px;
+  box-shadow:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.quiet-button,.soft-outline{
+  border:1px solid #d8e0e5;
+  background:#fbfcfd;
+  color:#3e4b54;
+  padding:10px 15px;
+}
+.quiet-button:hover,.soft-outline:hover{
+  border-color:#aabdc9;
+  background:#edf2f5;
+  transform:translateY(-1px);
+  box-shadow:none;
+}
+.primary-button,.profile-primary,.modal-submit{
+  border:1px solid #718fa4;
+  background:#718fa4;
+  color:white;
+}
+.primary-button:hover,.profile-primary:hover,.modal-submit:hover{
+  border-color:#5c798d;
+  background:#5c798d;
+}
+.daily-card,.daily-prompt-card,.profile-world-card,.village-summary,
+.friend-village-bottom,.village-board,.room-house,.public-thought,
+.friend-thought-card,.upload-card,.social-world,.friend-village-map,
+.admin-feature-card,.admin-tool-card,.profile-stats-grid div{
+  border:1px solid var(--mono-line);
+  border-radius:16px;
+  background:var(--mono-white);
+  box-shadow:0 6px 22px #25354108;
+}
+.daily-card{
+  padding:23px 24px 0;
+  background:linear-gradient(135deg,#fbfcfd 0%,#f6f8fa 100%);
+}
+.daily-thought>p{color:#252d33;font-size:16px;line-height:1.8}
+.thought-label,.thought-meta button{color:#667f91}
+.thought-meta .tag,.tag,.profile-topic,.live-pill{
+  border:1px solid #dce4e9;
+  border-radius:999px;
+  background:#eaf0f4;
+  color:#50697a;
+}
+.growth-ring{background:conic-gradient(#8da8ba 0deg,#e4eaee 65deg)}
+.growth-ring-inner{background:#fbfcfd}
+.growth-num,.growth-label b,.profile-level-line{color:#5c788d}
+.stat-inline b{color:#546f82}
+.social-world,.friend-village-map{
+  border:1px solid #dce4e9;
+  border-radius:18px;
+  background-color:#edf2f4;
+  background-image:
+    radial-gradient(ellipse 26% 38% at 14% 80%,#d7e0e1 0 47%,transparent 49%),
+    radial-gradient(ellipse 22% 34% at 86% 20%,#dbe5ec 0 48%,transparent 50%),
+    radial-gradient(#9eabb355 .7px,transparent .7px);
+  background-size:auto,auto,18px 18px;
+  box-shadow:0 8px 25px #2535410a;
+}
+.world-top-label,.world-top-label b{color:#61727d}
+.island{
+  border:1px solid #d7e0e4;
+  border-radius:50%;
+  background:#f8fafbe8;
+  box-shadow:0 3px 10px #2535410b;
+}
+.island strong{color:#526976}
+.island small{color:#849198}
+.world-person.me-node .neuron{filter:drop-shadow(0 3px 4px #2535411a)}
+.map-legend .dot-me{background:#718fa4;box-shadow:0 0 0 3px #d9e3e8}
+.friend-village-map{
+  background-image:
+    radial-gradient(ellipse 24% 36% at 12% 22%,#dce6e8 0 47%,transparent 49%),
+    radial-gradient(ellipse 24% 37% at 88% 78%,#d6e1e8 0 47%,transparent 49%),
+    radial-gradient(#9eabb355 .7px,transparent .7px);
+}
+.village-roads path{stroke:#ffffffd9;stroke-width:16}
+.village-roads path+path{stroke:#ffffffa8;stroke-width:10}
+.village-landmark{
+  border:1px solid #dce3e7;
+  border-radius:50%;
+  background:#fbfcf2e8;
+  box-shadow:0 6px 17px #2535410b;
+}
+.village-landmark span,.village-mark,.summary-icon,.mini-stat{color:#718fa4}
+.village-summary,.friend-village-bottom{
+  background:linear-gradient(120deg,#fbfcfd,#f1f5f7);
+}
+.room-house{
+  border-radius:12px;
+  background:#fbfcfd;
+  box-shadow:0 3px 12px #25354108;
+}
+.room-house:nth-child(3n+1),.room-house:nth-child(3n+2),.room-house:nth-child(3n){
+  background:#fbfcfd;
+}
+.room-house:hover{
+  border-color:#b6c8d2;
+  background:#f3f7f9;
+  box-shadow:0 6px 16px #25354110;
+}
+.house-illustration{border-radius:12px;background:#e8eef1}
+.friend-house .house-title{
+  border:1px solid #d9e1e5;
+  border-radius:999px;
+  background:#f9fbfc;
+  color:#35434b;
+  box-shadow:0 2px 6px #25354110;
+}
+.friend-house .house-thought{
+  border:1px solid #e2e7e9;
+  border-radius:8px;
+  background:#f8faf9e8;
+  color:#5f6d73;
+}
+.agora-tabs{border-bottom-color:#dce2e5}
+.agora-tab{color:#78848a}
+.agora-tab.active{
+  border-radius:999px;
+  background:#dce7ed;
+  color:#354d5c;
+  box-shadow:none;
+}
+.agora-tab.active:after{display:none}
+.village-board{
+  border-radius:16px;
+  background:#fbfcfd;
+  padding:20px;
+}
+.village-board:nth-child(2n),.village-board:nth-child(3n){background:#f6f8f9}
+.village-board:before,.village-board:after{display:none}
+.village-label h3{color:#29353b}
+.village-mark,.summary-icon{
+  border:1px solid #dce4e8;
+  border-radius:12px;
+  background:#e8eef1;
+}
+.house-illustration{background:#edf1f3}
+.public-thought,.friend-thought-card{
+  border-radius:13px;
+  background:#fbfcfd;
+}
+.public-thought:nth-child(3n+1),.public-thought:nth-child(3n+2),.public-thought:nth-child(3n){
+  background:#fbfcfd;
+}
+.public-thought:hover,.friend-thought-card:hover{
+  border-color:#cbd7dd;
+  background:#f5f8f9;
+  box-shadow:0 6px 18px #2535410d;
+}
+.profile-world-card{
+  background:
+    radial-gradient(ellipse 20% 36% at 5% 96%,#dce7ebaa 0 46%,transparent 48%),
+    #fbfcfd;
+}
+.profile-character{background:radial-gradient(ellipse at 50% 56%,#e8edf0 0 37%,#f4f6f7 38% 62%,transparent 63%)}
+.profile-world-info h2{color:#222c32;font-size:24px}
+.profile-stats-grid div{
+  border-radius:12px;
+  background:#f8fafb;
+}
+.admin-feature-card,.admin-tool-card{background:#fbfcfd}
+.admin-feature-icon{color:#718fa4}
+.mobile-nav{
+  border-top:1px solid #dce3e7;
+  border-radius:18px 18px 0 0;
+  background:#fbfcf4ed;
+  box-shadow:0 -6px 20px #2535410a;
+  backdrop-filter:blur(16px);
+}
+.mobile-nav button.active{color:#547286}
+.modal-backdrop{background:#20293166;backdrop-filter:blur(8px)}
+.modal{
+  border:1px solid #dce2e6;
+  border-radius:18px;
+  background:#fbfcfd;
+  box-shadow:0 22px 65px #15232d22;
+}
+.form-input,.form-textarea,.form-select{
+  border:1px solid #d8e0e5;
+  border-radius:10px;
+  background:#fff;
+}
+.toast{border-radius:999px;background:#36434b}
+/* Minimal blue-gray Y2K treatment for the conversation room. */
+#modal.chat-modal{
+  border:1px solid #dbe2e6;
+  border-radius:18px;
+  background:#fbfcfd;
+  box-shadow:0 22px 65px #15232d22;
+}
+.chat-modal .room-interior{background:#f6f8f9}
+.chat-modal .room-interior-head button{
+  border:1px solid #d8e1e5;
+  border-radius:999px;
+  background:#fbfcfd;
+  color:#4a5c66;
+  box-shadow:none;
+}
+.chat-modal .room-interior-head button:hover{background:#eaf0f3}
+.chat-modal .room-interior-title .tag{
+  border:1px solid #dce5e9;
+  background:#e8f0f3;
+  color:#526d7c;
+}
+.chat-modal .room-interior-title h2{
+  color:#202a30;
+  font-weight:600;
+  letter-spacing:-.6px;
+}
+.chat-modal .room-interior-title p{color:#7a868c}
+.chat-modal .room-scene{
+  border:1px solid #d8e2e6;
+  border-radius:14px;
+  background:
+    radial-gradient(ellipse 28% 42% at 14% 95%,#c8dce0 0 47%,transparent 49%),
+    radial-gradient(ellipse 23% 34% at 88% 10%,#d7e1e8 0 47%,transparent 49%),
+    #e7eff1;
+  box-shadow:inset 0 0 0 1px #fff9;
+}
+.chat-modal .room-scene:before,.chat-modal .room-scene:after{display:none}
+.chat-modal .room-window{
+  border-color:#c7d5da;
+  background:linear-gradient(180deg,#b8d7df 0 55%,#d7e1cf 56%);
+  box-shadow:0 5px 15px #334a5718;
+}
+.chat-modal .room-window:before,.chat-modal .room-window:after{background:#c7d5da}
+.chat-modal .room-table{
+  border:1px solid #aabcc5;
+  background:linear-gradient(140deg,#c3d3db,#93aab7);
+  box-shadow:0 7px 0 #9aadb6,0 12px 18px #334a571a;
+  color:#344650;
+}
+.chat-modal .room-table:before,.chat-modal .room-table:after{background:#97a7a8}
+.chat-modal .room-message p{
+  border:1px solid #e0e6e8;
+  background:#f1f4f5;
+  color:#3f4b50;
+}
+.chat-modal .room-message.mine p{
+  border-color:#ccdae2;
+  background:#dce8ed;
+  color:#364c58;
+}
+.chat-modal .room-compose input{
+  border:1px solid #d7e0e4;
+  border-radius:999px;
+  background:#fff;
+  color:#303a3f;
+}
+.chat-modal .room-compose input:focus{
+  border-color:#8ca8b8;
+  box-shadow:0 0 0 3px #dbe7ed;
+}
+.chat-modal .room-compose button{
+  border:1px solid #718fa4;
+  border-radius:999px;
+  background:#718fa4;
+  color:#fff;
+  box-shadow:none;
+}
+.chat-modal .room-compose button:hover{background:#5c798d}
+#siteEditBar{border-radius:14px;box-shadow:0 16px 44px #25354124}
+.admin-edit-bar #siteEditSave{background:#718fa4;border-color:#718fa4}
+body.login-page{
+  background:
+    radial-gradient(ellipse 28% 40% at 4% 96%,#dce6e9 0 48%,transparent 49%),
+    radial-gradient(ellipse 24% 34% at 96% 8%,#e3e9ed 0 48%,transparent 49%),
+    #f3f5f6!important;
+}
+.login-card{
+  border:1px solid #dce3e6;
+  border-radius:22px;
+  background:#fbfcfd;
+  box-shadow:0 20px 60px #22343f16;
+}
+.login-brand{color:#25323a}
+.login-brand span{color:#8a969d}
+.login-card .login-submit{
+  border:1px solid #718fa4;
+  border-radius:999px;
+  background:#718fa4;
+  color:#fff;
+}
+.login-card .login-submit:hover{background:#5c798d}
+.form-toggle,.back-home{color:#607888}
+.remember-row small,.login-note{color:#8a9499}
+@media(max-width:780px){
+  .view{padding-top:26px}
+  .welcome-row{margin-bottom:22px}
+  .welcome-row h1{font-size:clamp(27px,6vw,34px);letter-spacing:-1px}
+  .daily-card{padding:15px 13px 0}
+  .social-world{height:380px}
+  .friend-village-map{height:320px}
+  .village-board{padding:15px}
+}
+@media(max-width:460px){
+  .view{padding-top:21px}
+  .welcome-row h1{font-size:26px}
+  .welcome-row p{font-size:11px}
+  .daily-thought>p{font-size:14px}
+  .social-world{height:345px}
+  .friend-village-map{height:290px}
+  .chat-modal .room-interior-title h2{font-size:21px}
+}
