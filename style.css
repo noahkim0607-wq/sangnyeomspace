@@ -605,3 +605,178 @@ input[type=color],input[type=range]{border-radius:999px}
   .chat-modal .room-scene{box-shadow:3px 3px 0 #17191f}
   .chat-modal .room-messages{box-shadow:2px 2px 0 #17191f}
 }
+
+
+/* A very light pop-art touch across the site. */
+:root{
+  --soft-pop-ink:#39434d;
+  --soft-pop-blue:#dce7f6;
+  --soft-pop-pink:#f4dfdc;
+  --soft-pop-green:#e7eddc;
+  --soft-pop-yellow:#f7efcf;
+}
+body,.app-shell,.main{background-color:#faf9f6}
+.brand-mark{
+  border:1px solid #e9d8d5;
+  background:#f4e3e0;
+  color:#596879;
+}
+.nav-item.active:before,.status-dot{background:#b8c9df!important}
+.welcome-row h1 em,.world-heading .section-title h2,.section-title h2{
+  color:#586d83;
+}
+.daily-card,.social-world,.friend-village-map,.village-board,.room-house,
+.public-thought,.profile-world-card,.village-summary,.friend-village-bottom,
+.friend-thought-card,.upload-card{
+  border-color:#e7e4dd;
+  box-shadow:0 5px 18px #39434d0a;
+}
+.daily-card,.profile-world-card,.public-thought,.friend-thought-card,
+.village-summary,.friend-village-bottom,.upload-card{background-color:#fffefa}
+.social-world,.friend-village-map{
+  background-color:#f3f5f1;
+  background-image:
+    radial-gradient(#bdc9d4a8 .7px,transparent .7px);
+  background-size:17px 17px;
+}
+.village-board{
+  background-color:#fffefa;
+  background-image:radial-gradient(#d4dced55 .7px,transparent .7px);
+  background-size:18px 18px;
+}
+.village-board:nth-child(2n){background-color:#fffefa}
+.room-house:nth-child(3n+1){background:#fff9f7}
+.room-house:nth-child(3n+2){background:#f7f9fd}
+.room-house:nth-child(3n){background:#f8faf4}
+.room-house:after{background:#dce2e8}
+.agora-tab.active{
+  background:#fffefa;
+  color:#475d74;
+  box-shadow:0 2px 6px #39434d12;
+}
+.tag,.profile-topic,.live-pill{
+  border:1px solid #e8e5dd;
+  background:#f0f3ed;
+  color:#667666;
+}
+.village-mark,.summary-icon,.footer-sun,.mini-stat{
+  border:1px solid #e7e2d9;
+  background:#f4e8e3;
+  color:#7d7180;
+}
+.thought-footer{background:#f1f2f5}
+.thought-footer .footer-sun{background:#f7efcf;color:#817557}
+.primary-button,.profile-primary,.modal-submit,.room-compose button{
+  background:#657b91;
+  border-color:#657b91;
+}
+.primary-button:hover,.profile-primary:hover,.modal-submit:hover{
+  background:#536a81;
+}
+.quiet-button:hover,.soft-outline:hover,.room-house:hover,
+.public-thought:hover,.friend-thought-card:hover{
+  border-color:#d2dce6;
+  background-color:#f8faff;
+}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline-color:#9aafc6;
+}
+/* Keep the table scene playful, with gentle pastel dots and soft edges. */
+#modal.chat-modal{
+  border:1px solid #e7e1db;
+  border-radius:18px;
+  background:#fffefa;
+  box-shadow:0 20px 55px #39434d20;
+}
+.chat-modal .room-interior{background:#faf9f6;color:var(--soft-pop-ink)}
+.chat-modal .room-interior-head button{
+  border:1px solid #e5e2dc;
+  background:#fffefa;
+  color:#626c73;
+  box-shadow:0 2px 5px #39434d0b;
+}
+.chat-modal .room-interior-head button:hover{background:#f1f5fa}
+.chat-modal .room-interior-title .tag{
+  border:1px solid #e7dfd8;
+  background:#f4e5e1;
+  color:#756c70;
+}
+.chat-modal .room-interior-title h2{color:#39434d;font-weight:600}
+.chat-modal .room-interior-title p{color:#858982}
+.chat-modal .room-scene{
+  border:1px solid #e5e5df;
+  border-radius:13px;
+  background-color:#f0f2ed;
+  background-image:
+    radial-gradient(#b7c9df88 .8px,transparent .8px),
+    radial-gradient(#e9c5bf66 .8px,transparent .8px);
+  background-size:18px 18px,54px 54px;
+  box-shadow:0 4px 12px #39434d0c;
+}
+.chat-modal .room-window{
+  border:5px solid #d8ddd8;
+  border-bottom-width:7px;
+  border-radius:7px;
+  background:linear-gradient(180deg,#e7eddc 0 53%,#d9e6ec 54%);
+  box-shadow:0 3px 9px #39434d12;
+}
+.chat-modal .room-window:before,.chat-modal .room-window:after{background:#d8ddd8}
+.chat-modal .room-table{
+  border:1px solid #abb9cf;
+  background:#cbd7eb;
+  box-shadow:0 7px 0 #b8c4d8,0 12px 15px #39434d18;
+  color:#45566a;
+  font-weight:600;
+}
+.chat-modal .room-table:before,.chat-modal .room-table:after{background:#aeb6b2}
+.chat-modal .table-cup{color:#fffefa}
+.chat-modal .table-flower{color:#d9a9a6}
+.chat-modal .seated-person small{
+  border:1px solid #e6e2dc;
+  background:#fffefaed;
+  color:#626c73;
+  box-shadow:0 2px 5px #39434d0d;
+}
+.chat-modal .room-messages{
+  border:1px solid #e8e5df;
+  border-radius:13px;
+  background:#fffefa;
+  box-shadow:0 3px 9px #39434d0a;
+}
+.chat-modal .room-message b{color:#737c7c}
+.chat-modal .room-message p{
+  border:1px solid #e5e8ed;
+  border-radius:4px 12px 12px 12px;
+  background:#f1f3f6;
+  color:#454d54;
+}
+.chat-modal .room-message.mine p{
+  border-color:#d4deed;
+  background:#dce7f6;
+  color:#3f5164;
+}
+.chat-modal .room-compose input{
+  border:1px solid #e0e2de;
+  border-radius:999px;
+  background:#fffefa;
+  color:#39434d;
+}
+.chat-modal .room-compose input:focus{
+  border-color:#b6c5d7;
+  box-shadow:0 0 0 3px #dce7f655;
+}
+.chat-modal .room-compose button{
+  border:1px solid #e6d4d1;
+  border-radius:999px;
+  background:#f1deda;
+  color:#5f5558;
+  box-shadow:0 2px 6px #39434d12;
+}
+.chat-modal .room-compose button:hover{background:#e9d1cd;color:#4e494b}
+.chat-modal .room-compose button:active{
+  transform:translateY(1px);
+  box-shadow:0 1px 3px #39434d12;
+}
+@media(max-width:780px){
+  #modal.chat-modal{box-shadow:0 14px 36px #39434d20}
+}
