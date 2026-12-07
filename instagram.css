@@ -70,3 +70,13 @@ html.modal-open,html.modal-open body{overflow:hidden!important;overscroll-behavi
 #modalBackdrop>.modal{margin:auto 0;max-height:calc(100dvh - 36px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 #modalBackdrop>.neuron-profile-modal{overflow-y:auto!important;overflow-x:hidden!important;touch-action:pan-y}
 @media(max-width:780px){#adminQuickEdit{right:12px;bottom:76px;padding:10px 13px;font-size:11px}#modalBackdrop{padding:12px}#modalBackdrop>.modal{max-height:calc(100dvh - 24px);margin:auto 0}.neuron-profile{padding:0 18px 20px}.profile-cover{margin:0 -18px}}
+
+.radar-mark{fill:#0F4C81;stroke:#fff;stroke-width:1.6;transition:all .28s ease}.radar-value{transition:all .38s ease}
+.admin-text-tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;padding:8px 0 12px;border-bottom:1px solid #DCE3EB}
+.admin-text-tools label{display:grid;gap:5px;color:#0F4C81;font:600 11px Pretendard,sans-serif}
+.admin-text-tools textarea{width:100%;min-height:54px;resize:vertical;border:1px solid #DCE3EB;border-radius:8px;padding:9px;background:#fff;color:#111318;font:12px/1.5 Pretendard,sans-serif}
+.admin-text-tools button{min-height:36px;padding:8px 12px;border:1px solid #DCE3EB;border-radius:8px;background:#fff;color:#0F4C81;font:600 11px Pretendard,sans-serif}
+.admin-text-tools button:disabled{opacity:.45;cursor:not-allowed}
+.admin-text-tools button:not(:disabled):hover{background:#EAF1F8}
+.admin-edit-bar .admin-text-tools{grid-column:1/-1}
+@media(max-width:780px){.admin-text-tools{grid-template-columns:minmax(0,1fr) auto;gap:7px}.admin-text-tools label{font-size:10px}.admin-text-tools textarea{min-height:48px}}
