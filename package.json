@@ -1,0 +1,1 @@
+{"name":"sangnyeomspace","version":"1.0.0","private":true,"description":"상념공간 인증 서버와 정적 앱","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
