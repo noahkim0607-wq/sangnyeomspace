@@ -161,12 +161,3 @@ input[type=color],input[type=range]{border-radius:999px}
 .profile-axis-entries{display:grid;gap:8px;margin-top:10px}.profile-axis-entries h4{margin:2px 0;color:#526d87;font-size:12px}.profile-axis-entries article{padding:10px 0;border-top:1px solid #e7e8e8}.profile-axis-entries time{color:#96999a;font-size:9px}.profile-axis-entries article p{margin:5px 0 0;font-size:11px;line-height:1.7;white-space:pre-wrap}
 @media(max-width:780px){.highlight-list{grid-template-columns:1fr}.friend-request-row{grid-template-columns:30px minmax(0,1fr) auto auto;gap:6px}.friend-request-row button{padding:7px 8px;font-size:10px}.profile-history{padding:12px}.profile-axis-buttons button{font-size:8px;padding:4px 5px}}
 
-/* Photo avatars keep the neuronal silhouette of each profile. */
-.avatar-photo-shell{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1;overflow:visible;flex:none}
-.avatar-photo-shell>.avatar-photo{position:relative;z-index:1;width:68%;height:auto;aspect-ratio:1;object-fit:cover;border:2px solid #fff;border-radius:50%;box-shadow:0 2px 8px #26334224;box-sizing:border-box}
-.avatar-photo-branches{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:2;pointer-events:none}
-.avatar-photo-shell:has(+ .node-name){width:33px}
-.profile-neuron-wrap .avatar-photo-shell{position:absolute;inset:-9px;width:116px}
-.profile-neuron-wrap .avatar-photo-shell>.avatar-photo{width:68%;border-width:3px;box-shadow:0 5px 16px #26334224}
-.main-avatar .avatar-photo-shell{width:73px}
-.mini-avatar:has(.avatar-photo-shell),.friend-face:has(.avatar-photo-shell),.public-face:has(.avatar-photo-shell),.message-face:has(.avatar-photo-shell),.invite-face:has(.avatar-photo-shell){overflow:visible}
