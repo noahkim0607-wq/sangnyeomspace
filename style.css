@@ -212,3 +212,121 @@ input[type=color],input[type=range]{border-radius:999px}
     padding:10px;
   }
 }
+
+
+/* Clean, modern styling for the agora and village views. */
+.agora-tabs{
+  gap:6px;
+  padding:5px;
+  border:1px solid #e6eaf0;
+  border-radius:10px;
+  background:#f4f6f8;
+}
+.agora-tab{
+  padding:9px 13px;
+  border-radius:7px;
+  color:#687482;
+  transition:background .18s ease,color .18s ease,box-shadow .18s ease;
+}
+.agora-tab.active{
+  color:#243b53;
+  background:#fff;
+  box-shadow:0 1px 3px #182b3d12;
+}
+.agora-tab.active:after{display:none}
+.agora-tab span{color:#8793a0}
+.agora-explain{color:#84909d}
+.village-board{
+  padding:20px;
+  border:1px solid #e5e9ee;
+  border-radius:12px;
+  background:#fff;
+  box-shadow:0 3px 12px #243b5308;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.village-board:nth-child(2n){background:#fff}
+.village-board:before,.village-board:after{display:none}
+.village-board-head{margin-bottom:16px}
+.village-mark{
+  width:36px;
+  height:36px;
+  border:1px solid #e5eaf0;
+  background:#f4f7fa;
+  color:#496883;
+}
+.village-label h3{color:#253648}
+.village-label small,.village-head-meta{color:#7b8794}
+.village-head-meta b{color:#496883}
+.houses-row{gap:11px}
+.room-house{
+  min-height:100px;
+  padding:12px;
+  border:1px solid #e7ebef;
+  border-radius:9px;
+  background:#fbfcfd;
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.room-house:hover{
+  transform:translateY(-2px);
+  border-color:#cad7e2;
+  background:#fff;
+  box-shadow:0 5px 14px #243b5310;
+}
+.room-house:after{background:#e4eaf0}
+.house-illustration{
+  background:#f1f5f8;
+  border:1px solid #e5ebf0;
+}
+.room-house-copy h4{color:#26394b}
+.room-house-copy p,.room-house-copy small{color:#7b8794}
+.village-board-foot button,.public-thought-bottom button{color:#496883}
+.friend-village-map{
+  border-color:#e5e9ee;
+  border-radius:12px;
+  background-color:#f6f8fa;
+  background-image:radial-gradient(#c9d3dd .7px,transparent .7px);
+  background-size:18px 18px;
+}
+.village-roads path{stroke:#e1e7ed;stroke-width:16}
+.village-roads path+path{stroke:#e8edf2;stroke-width:11}
+.village-landmark{
+  border-color:#e3e9ef;
+  background:#ffffffed;
+  box-shadow:0 5px 16px #243b530d;
+}
+.village-landmark span{color:#496883}
+.village-landmark b{color:#26394b}
+.village-landmark small,.village-edge-note{color:#7b8794}
+.friend-house{gap:5px}
+.house-art{filter:drop-shadow(0 3px 4px #243b5318)}
+.house-title{
+  border:1px solid #e4e9ee;
+  background:#ffffffed;
+  color:#34485b;
+}
+.house-thought{
+  border:1px solid #e8edf1;
+  background:#ffffffde;
+  color:#667687;
+}
+.friend-village-bottom,.village-summary{
+  border-color:#e5e9ee;
+  border-radius:10px;
+  background:#fff;
+}
+.friend-thought-card,.public-thought{
+  border-color:#e5e9ee;
+  border-radius:9px;
+  background:#fff;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.friend-thought-card:hover,.public-thought:hover{
+  border-color:#cad7e2;
+  box-shadow:0 4px 12px #243b530b;
+}
+@media(max-width:780px){
+  .agora-tabs{gap:3px;padding:4px}
+  .agora-tab{padding:8px 9px}
+  .village-board{padding:15px}
+  .houses-row{gap:8px}
+}
