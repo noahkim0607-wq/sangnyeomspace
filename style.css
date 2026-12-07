@@ -330,3 +330,142 @@ input[type=color],input[type=range]{border-radius:999px}
   .village-board{padding:15px}
   .houses-row{gap:8px}
 }
+
+
+/* Muted, modern styling for the conversation table. */
+#modal.chat-modal{
+  border:1px solid #e4e1d9;
+  border-radius:16px;
+  background:#f8f7f3;
+  box-shadow:0 24px 70px #20251f26;
+}
+.chat-modal .room-interior{
+  min-height:500px;
+  background:#f5f4f0;
+  color:#292d29;
+}
+.chat-modal .room-interior-head{padding:18px 22px 9px}
+.chat-modal .room-interior-head button{
+  border-color:#deded5;
+  border-radius:8px;
+  background:#fbfaf7;
+  color:#656b63;
+  transition:background .18s ease,border-color .18s ease;
+}
+.chat-modal .room-interior-head button:hover{
+  border-color:#c8cec7;
+  background:#fff;
+}
+.chat-modal .room-interior-title .tag{
+  border:1px solid #e2e3db;
+  background:#eeefea;
+  color:#687264;
+}
+.chat-modal .room-interior-title h2{
+  color:#292e2b;
+  font-weight:500;
+  letter-spacing:-.45px;
+}
+.chat-modal .room-interior-title p{color:#7e837d}
+.chat-modal .room-scene{
+  height:202px;
+  margin:14px 22px 0;
+  border:1px solid #e4e5df;
+  border-radius:12px;
+  background-color:#eaebe6;
+  background-image:radial-gradient(#cfd3cc .65px,transparent .65px);
+  background-size:16px 16px;
+}
+.chat-modal .room-window{
+  top:17px;
+  width:110px;
+  height:78px;
+  border:6px solid #d8dbd4;
+  border-bottom-width:8px;
+  border-radius:5px;
+  background:linear-gradient(180deg,#dfe5df 0 55%,#cfd8ce 56%);
+  box-shadow:0 4px 14px #3d493b12,inset 0 0 0 1px #f5f5f0;
+}
+.chat-modal .room-window:before,.chat-modal .room-window:after{background:#d8dbd4}
+.chat-modal .room-table{
+  top:67%;
+  width:218px;
+  height:58px;
+  border:1px solid #c2beb4;
+  background:#c8c5bb;
+  box-shadow:0 8px 0 #b5b1a7,0 13px 18px #343b331c;
+  color:#4f554f;
+  font:500 10px 'Noto Serif KR',serif;
+}
+.chat-modal .room-table:before,.chat-modal .room-table:after{
+  bottom:-27px;
+  width:4px;
+  height:31px;
+  background:#aaa79e;
+}
+.chat-modal .table-cup{color:#f7f6f1}
+.chat-modal .table-flower{color:#7e8978}
+.chat-modal .seated-person small{
+  border:1px solid #e3e4de;
+  background:#f8f8f4e8;
+  color:#626a61;
+}
+.chat-modal .room-messages{
+  max-height:165px;
+  margin:10px 22px 0;
+  padding:12px 14px;
+  border:1px solid #e7e5df;
+  border-radius:11px;
+  background:#fbfaf7;
+}
+.chat-modal .room-message b{color:#697168}
+.chat-modal .room-message p{color:#3d423d}
+.chat-modal .room-message.mine p{color:#536257}
+.chat-modal .room-compose{
+  gap:8px;
+  margin:14px 22px 18px;
+  padding-top:13px;
+}
+.chat-modal .room-compose .language-policy{color:#898d86}
+.chat-modal .room-compose input{
+  min-height:42px;
+  border:1px solid #dcded8;
+  border-radius:9px;
+  background:#fff;
+  color:#303631;
+  padding:10px 13px;
+  font-size:9px;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.chat-modal .room-compose input:focus{
+  border-color:#aab4a8;
+  box-shadow:0 0 0 3px #8996811c;
+}
+.chat-modal .room-compose input::placeholder{color:#9a9e97}
+.chat-modal .room-compose button{
+  min-width:68px;
+  border:1px solid #536257;
+  border-radius:9px;
+  background:#536257;
+  color:#fff;
+  font-size:9px;
+  transition:background .18s ease,transform .18s ease;
+}
+.chat-modal .room-compose button:hover{background:#424f46}
+.chat-modal .room-compose button:active{transform:translateY(1px)}
+@media(max-width:780px){
+  #modal.chat-modal{border-radius:14px}
+  .chat-modal .room-interior{min-height:470px}
+  .chat-modal .room-interior-head{padding:14px 15px 8px}
+  .chat-modal .room-scene{height:178px;margin:12px 14px 0}
+  .chat-modal .room-messages{margin:9px 14px 0;padding:10px 11px}
+  .chat-modal .room-compose{margin:12px 14px 15px}
+}
+@media(max-width:460px){
+  .chat-modal .room-interior{min-height:445px}
+  .chat-modal .room-scene{height:164px;margin-inline:10px}
+  .chat-modal .room-table{width:180px;height:53px}
+  .chat-modal .room-messages{margin-inline:10px}
+  .chat-modal .room-compose{margin-inline:10px}
+  .chat-modal .room-compose button{min-width:58px;padding-inline:9px}
+}
