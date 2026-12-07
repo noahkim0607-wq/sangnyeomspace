@@ -2036,3 +2036,323 @@ body.login-page{
 .login-card .login-submit:hover{background:#303632}
 .form-toggle,.back-home{color:#5f7180}
 .remember-row small,.login-note{color:#7c827f}
+
+
+/* Quiet editorial styling inspired by Kinfolk's magazine-like restraint. */
+:root{
+  --ink:#252522;
+  --muted:#797870;
+  --line:#dfddd6;
+  --paper:#f3f1eb;
+  --cream:#fbfaf6;
+  --olive:#777669;
+  --olive-deep:#4f514b;
+  --sage:#e7e6df;
+  --peach:#e9e3da;
+  --gold:#9b8e73;
+  --shadow:0 7px 24px #28251f0a;
+}
+body,.app-shell,.main{background:#f3f1eb!important;color:#252522}
+.sidebar,.topbar{background:#f7f5ef;border-color:#dfddd6}
+.sidebar{box-shadow:none}
+.brand,.brand-light,.breadcrumbs strong{color:#292925}
+.brand-mark{
+  border:1px solid #d8d5cc;
+  border-radius:50%;
+  background:#e4e1d8;
+  color:#44443d;
+}
+.world-chip,.world-note{background:#eceae3}
+.nav-item.active{background:#e8e6df;color:#42423b}
+.nav-item.active:before,.status-dot{background:#978e7b!important}
+.nav-item.active>span:first-child,.world-note strong,.top-actions b,
+.thought-meta button{color:#6d685b}
+.view{padding-top:46px}
+.welcome-row{margin-bottom:32px}
+.welcome-row h1{
+  margin:13px 0 10px;
+  color:#242420;
+  font:400 clamp(31px,3.4vw,43px)/1.2 'Noto Serif KR',Georgia,serif;
+  letter-spacing:-1.25px;
+}
+.welcome-row h1 em{color:#737064;font-style:normal}
+.welcome-row p{color:#78776e;font-size:12px;line-height:1.85}
+.eyebrow{color:#88867e;letter-spacing:1.7px;font-size:8px}
+.eyebrow-line{background:#c9c6bc}
+.quiet-button,.soft-outline,.primary-button,.profile-primary,
+.profile-secondary,.modal-submit,.small-link,.admin-toggle{
+  border-radius:2px;
+  box-shadow:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.quiet-button,.soft-outline{
+  border:1px solid #bdbab1;
+  background:transparent;
+  color:#4c4b44;
+  padding:10px 14px;
+}
+.quiet-button:hover,.soft-outline:hover{background:#e9e7df;border-color:#99958a}
+.primary-button,.profile-primary,.modal-submit{
+  border:1px solid #55544c;
+  background:#55544c;
+  color:#f9f8f3;
+}
+.primary-button:hover,.profile-primary:hover,.modal-submit:hover{background:#383832}
+.daily-card,.daily-prompt-card,.profile-world-card,.village-summary,
+.friend-village-bottom,.village-board,.room-house,.public-thought,
+.friend-thought-card,.upload-card,.social-world,.friend-village-map,
+.admin-feature-card,.admin-tool-card,.profile-stats-grid div{
+  border:1px solid #dedcd5;
+  border-radius:2px;
+  background:#fbfaf6;
+  box-shadow:none;
+  background-image:none!important;
+}
+.daily-card{
+  border-top:1px solid #bcb8ad;
+  border-bottom:1px solid #dedcd5;
+  padding:25px 26px 0;
+}
+.daily-card:before,.daily-card:after{content:none!important;display:none!important}
+.daily-card-main{padding-bottom:22px}
+.avatar-glow{background:none}
+.daily-thought>p{
+  color:#2d2d29;
+  font:400 17px/1.85 'Noto Serif KR',Georgia,serif;
+}
+.thought-label{color:#626158}
+.thought-meta .tag,.tag,.profile-topic,.live-pill{
+  border:0;
+  border-radius:0;
+  background:#e9e7df;
+  color:#686456;
+}
+.growth-ring{background:conic-gradient(#8a877a 0deg,#e4e2dc 65deg)}
+.growth-ring-inner{background:#fbfaf6}
+.growth-num,.growth-label b,.profile-level-line,.stat-inline b{color:#666358}
+.social-world,.friend-village-map{
+  border:1px solid #d4d2ca;
+  border-radius:0;
+  background:#eae9e3!important;
+  background-image:
+    linear-gradient(#6f706b0b 1px,transparent 1px),
+    linear-gradient(90deg,#6f706b0b 1px,transparent 1px)!important;
+  background-size:42px 42px!important;
+}
+.social-world:before,.friend-village-map:before{content:none!important;display:none!important}
+.world-top-label,.world-top-label b{color:#67675f}
+.island{
+  border:1px solid #c9c7bd;
+  border-radius:50%;
+  background:#f4f2ebed;
+  box-shadow:none;
+}
+.island strong{color:#4e4e47}
+.island small{color:#85837a}
+.world-person.me-node .neuron{filter:drop-shadow(0 2px 2px #25252218)}
+.map-legend .dot-me{background:#767668;box-shadow:0 0 0 3px #dcdad2}
+.village-roads path{stroke:#faf9f3c9;stroke-width:16}
+.village-roads path+path{stroke:#faf9f3a8;stroke-width:10}
+.village-landmark{
+  border:1px solid #d1cfc6;
+  border-radius:50%;
+  background:#f7f5eeed;
+  box-shadow:none;
+}
+.village-landmark span{color:#8b806e}
+.village-summary,.friend-village-bottom{
+  border:1px solid #dedcd5;
+  background:#fbfaf6;
+}
+.village-mark,.summary-icon,.mini-stat{
+  border:1px solid #dedbd2;
+  border-radius:50%;
+  background:#ece9e1;
+  color:#777467;
+}
+.room-house{
+  border:1px solid #e0ded7;
+  border-radius:2px;
+  background:#fbfaf6!important;
+  box-shadow:none;
+}
+.room-house:nth-child(3n+1),.room-house:nth-child(3n+2),.room-house:nth-child(3n){background:#fbfaf6!important}
+.room-house:hover{border-color:#aaa79c;background:#f4f2eb!important;box-shadow:none}
+.house-illustration{border-radius:50%;background:#eeece5}
+.friend-house .house-title{
+  border:1px solid #d8d5cc;
+  border-radius:0;
+  background:#f7f5ee;
+  color:#4b4a44;
+  box-shadow:none;
+}
+.friend-house .house-thought{
+  border:0;
+  border-radius:0;
+  background:#f7f5eeeb;
+  color:#69675f;
+}
+.agora-tabs{border-bottom:1px solid #d5d2c9}
+.agora-tab{
+  border-radius:0;
+  color:#828077;
+  padding-bottom:11px;
+}
+.agora-tab.active{
+  background:transparent;
+  color:#33332e;
+  box-shadow:inset 0 -1px 0 #55544c;
+  font-weight:600;
+}
+.agora-tab.active:after{display:none}
+.village-board{
+  border:0;
+  border-top:1px solid #c9c6bc;
+  border-radius:0;
+  background:#f8f7f2!important;
+  padding:24px 18px 21px;
+  box-shadow:none;
+}
+.village-board:nth-child(2n),.village-board:nth-child(3n){background:#f8f7f2!important}
+.village-board:before,.village-board:after{content:none!important;display:none!important}
+.village-label h3{color:#302f2a;font:400 19px 'Noto Serif KR',Georgia,serif}
+.village-mark{
+  border:0;
+  border-radius:50%;
+  background:#e6e3d9;
+}
+.public-thought,.friend-thought-card{
+  border:1px solid #e1ded6;
+  border-radius:0;
+  background:#fbfaf6!important;
+}
+.public-thought:nth-child(3n+1),.public-thought:nth-child(3n+2),.public-thought:nth-child(3n){background:#fbfaf6!important}
+.public-thought:hover,.friend-thought-card:hover{
+  border-color:#aaa69a;
+  background:#f6f4ed!important;
+  box-shadow:none;
+}
+.profile-world-card{
+  border:1px solid #dedcd5;
+  border-radius:0;
+  background:#fbfaf6!important;
+}
+.profile-character{border-radius:0;background:#eeece5!important}
+.profile-world-info h2{color:#2b2b27;font:400 26px 'Noto Serif KR',Georgia,serif}
+.profile-stats-grid div{border-radius:0;background:#f8f7f2}
+.admin-feature-card,.admin-tool-card{background:#fbfaf6}
+.mobile-nav{
+  border-top:1px solid #d8d6cf;
+  border-radius:0;
+  background:#f7f6f0ed;
+  box-shadow:none;
+}
+.mobile-nav button.active{color:#605d52}
+.modal-backdrop{background:#28272170;backdrop-filter:blur(5px)}
+.modal{
+  border:1px solid #d6d3ca;
+  border-radius:0;
+  background:#fbfaf6;
+  box-shadow:0 18px 55px #25231f19;
+}
+.form-input,.form-textarea,.form-select{
+  border:1px solid #d5d2c9;
+  border-radius:0;
+  background:#fffefa;
+}
+.toast{border-radius:0;background:#49483f}
+#siteEditBar{border-radius:0;box-shadow:0 12px 35px #25231f18}
+.admin-edit-bar #siteEditSave{background:#55544c;border-color:#55544c}
+/* The conversation scene uses a quiet, natural editorial palette. */
+#modal.chat-modal{
+  border:1px solid #d6d3ca;
+  border-radius:0;
+  background:#fbfaf6;
+  box-shadow:0 18px 55px #25231f19;
+}
+.chat-modal .room-interior{background:#f6f4ee}
+.chat-modal .room-interior-head button{
+  border:1px solid #d4d1c8;
+  border-radius:0;
+  background:#fbfaf6;
+  color:#4b4a43;
+  box-shadow:none;
+}
+.chat-modal .room-interior-head button:hover{background:#e9e6dd}
+.chat-modal .room-interior-title .tag{background:#e9e7df;color:#686456}
+.chat-modal .room-interior-title h2{
+  color:#272722;
+  font:400 25px/1.25 'Noto Serif KR',Georgia,serif;
+}
+.chat-modal .room-interior-title p{color:#7a786f}
+.chat-modal .room-scene{
+  border:1px solid #d5d2c9;
+  border-radius:0;
+  background:#e5e4dc!important;
+  background-image:
+    linear-gradient(#6a6a620a 1px,transparent 1px),
+    linear-gradient(90deg,#6a6a620a 1px,transparent 1px)!important;
+  background-size:36px 36px!important;
+  box-shadow:none;
+}
+.chat-modal .room-scene:before,.chat-modal .room-scene:after{content:none!important;display:none!important}
+.chat-modal .room-window{border-color:#c6c4ba;background:#d7e1df;box-shadow:none}
+.chat-modal .room-window:before,.chat-modal .room-window:after{background:#c6c4ba}
+.chat-modal .room-table{
+  border:1px solid #9e998c;
+  background:#bcb5a6;
+  box-shadow:0 6px 0 #a9a394,0 9px 14px #25231f12;
+  color:#46443e;
+}
+.chat-modal .room-table:before,.chat-modal .room-table:after{background:#979286}
+.chat-modal .room-message p{background:#f0eee8;border-color:#dedbd3;color:#44433d}
+.chat-modal .room-message.mine p{background:#e5e7dd;border-color:#d2d4c9;color:#45473f}
+.chat-modal .room-compose input{
+  border:1px solid #d3d0c7;
+  border-radius:0;
+  background:#fffefa;
+  color:#30302c;
+}
+.chat-modal .room-compose input:focus{border-color:#8c897d;box-shadow:0 0 0 2px #e6e3d9}
+.chat-modal .room-compose button{
+  border:1px solid #55544c;
+  border-radius:0;
+  background:#55544c;
+  color:#fbfaf6;
+  box-shadow:none;
+}
+.chat-modal .room-compose button:hover{background:#393832}
+body.login-page{background:#f3f1eb!important}
+.login-card{
+  border:1px solid #dedcd5;
+  border-radius:0;
+  background:#fbfaf6;
+  box-shadow:0 12px 36px #25231f12;
+}
+.login-brand{color:#292925}
+.login-brand span{color:#88867e}
+.login-card .login-submit{
+  border:1px solid #55544c;
+  border-radius:0;
+  background:#55544c;
+  color:#fbfaf6;
+}
+.login-card .login-submit:hover{background:#393832}
+.form-toggle,.back-home{color:#68665d}
+.remember-row small,.login-note{color:#85837a}
+@media(max-width:780px){
+  .view{padding-top:27px}
+  .welcome-row{margin-bottom:23px}
+  .welcome-row h1{font-size:clamp(28px,6vw,35px)}
+  .daily-card{padding:16px 14px 0}
+  .social-world{height:380px}
+  .friend-village-map{height:320px}
+}
+@media(max-width:460px){
+  .view{padding-top:22px}
+  .welcome-row h1{font-size:26px}
+  .welcome-row p{font-size:11px}
+  .daily-thought>p{font-size:15px}
+  .social-world{height:345px}
+  .friend-village-map{height:292px}
+}
