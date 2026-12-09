@@ -23,4 +23,29 @@
 .recovery-panel p{color:#716A68;line-height:1.75}
 .recovery-close{color:#405D7A}
 @media(max-width:520px){.login-card{box-shadow:none!important;}.login-brand span{font-size:8px}}
+</style><style data-theme="model-2-neo-brutalist-auth">
+.login-page{background-color:#F1F0EA!important;background-image:radial-gradient(#AEB6B8 1px,transparent 1px)!important;background-size:15px 15px!important}
+.login-card{border:2px solid #20252B!important;border-radius:2px!important;background:#F8F7F1!important;box-shadow:none!important}
+.login-brand{color:#202F43!important;font-weight:800;letter-spacing:-.05em}
+.login-brand:before{border:2px solid #20252B!important;border-radius:2px!important;background:#D5BD70!important;color:#20252B!important;box-shadow:none!important;transform:rotate(-3deg)}
+.login-brand span{color:#59636B!important}
+.login-intro small{color:#A64F4B!important;letter-spacing:.1em!important}
+.login-intro h1{color:#20252B!important;letter-spacing:-.06em;font-weight:800}
+.login-intro p{color:#59636B!important}
+.login-card label{color:#20252B!important}
+.login-card label small,.login-note{color:#59636B!important}
+.login-card input{border:2px solid #20252B!important;border-radius:2px!important;background:#F1F0EA!important;color:#20252B!important;box-shadow:none!important}
+.login-card input:focus{outline:3px solid #A64F4B!important;outline-offset:2px}
+.login-submit{background:#365A7C!important;border:2px solid #20252B!important;border-radius:2px!important;color:#fff!important;box-shadow:none!important}
+.login-submit:hover{background:#A64F4B!important;transform:none!important}
+.form-toggle,.back-home{color:#365A7C!important}
+.form-toggle:hover,.back-home:hover{color:#A64F4B!important}
+.login-note{border:1px dashed #20252B!important;border-radius:2px!important;background:#E7E3D7!important;padding:11px 13px}
+.recovery-overlay{background:#20252B99!important;backdrop-filter:none!important}
+.recovery-panel{border:2px solid #20252B!important;border-radius:2px!important;background:#F8F7F1!important;box-shadow:none!important}
+.recovery-eyebrow{color:#A64F4B!important;letter-spacing:.1em!important}
+.recovery-panel h2{color:#20252B!important;letter-spacing:-.05em}
+.recovery-panel p{color:#59636B!important;line-height:1.75}
+.recovery-close{color:#365A7C!important}
+@media(max-width:520px){.login-card{box-shadow:none!important}}
 </style></head><body class="login-page"><main class="login-card"><a class="login-brand" href="/">상념공간 <span>생각이 사람을 만나도록</span></a><div class="login-intro"><small>오늘의 한 줄부터</small><h1 id="formTitle">다시 만나서 반가워요</h1><p id="formDescription">로그인하고 오늘의 연결을 이어가요.</p></div><div id="loginError" role="alert"></div><form id="loginForm"><label>이메일<input name="email" type="email" autocomplete="username" required placeholder="name@example.com"></label><label>비밀번호<input name="password" type="password" autocomplete="current-password" required placeholder="비밀번호"></label><label class="remember-row"><input name="remember" type="hidden" value="off"><input name="remember" type="checkbox" value="on" checked><span><b>로그인 유지</b><small>이 브라우저에서 30일 동안 로그인 상태를 유지해요.</small></span></label><button class="login-submit">로그인</button></form><form id="registerForm" hidden><label>아이디<input name="name" maxlength="24" required placeholder="마을에서 사용할 이름"></label><label>이메일<input name="email" type="email" autocomplete="username" required placeholder="name@example.com"></label><label>비밀번호 <small>10자 이상</small><input name="password" type="password" minlength="10" autocomplete="new-password" required placeholder="10자 이상 입력"></label><label>사이트 접근 암호<input name="accessPassword" type="password" autocomplete="off" required placeholder="초대받은 사이트 암호"></label><button class="login-submit">계정 만들기</button></form><button id="formToggle" class="form-toggle">처음이라면, 계정 만들기</button><button id="recoveryLink" class="form-toggle recovery-link" type="button">비밀번호가 기억나지 않나요?</button><p class="login-note">가입에는 초대 암호가 필요해요. 첫 계정은 관리자 계정이 돼요.</p><a class="back-home" href="/">← 상념공간</a><section id="recoveryDialog" class="recovery-overlay" role="dialog" aria-modal="true" aria-labelledby="recoveryTitle" hidden><div class="recovery-panel"><button id="recoveryClose" class="recovery-close" type="button" aria-label="안내 닫기">×</button><span class="recovery-eyebrow">ACCOUNT RECOVERY</span><h2 id="recoveryTitle">비밀번호를 바꾸고 싶다면</h2><p>현재는 이메일 인증 없이 비밀번호를 바꿀 수 없어요. 다른 사람이 계정에 들어가는 일을 막기 위한 설정이에요.</p><p>로그인하기 어렵다면 관리자에게 아이디와 가입 이메일을 알려주세요. 확인 후 재설정을 도와드릴게요.</p><button id="recoveryConfirm" class="login-submit" type="button">확인</button></div></section></main><script src="/login.js" defer></script></body></html>
