@@ -89,7 +89,7 @@
     }
     ctx.restore();
     if(pointer.active){ctx.save();ctx.globalCompositeOperation='screen';glow(pointer.x,pointer.y,155,.24);ctx.restore()}
-    frame++;raf=requestAnimationFrame(render);
+    frame++;if(!reduced)raf=requestAnimationFrame(render);
   }
   host.addEventListener('pointermove',move,{passive:true});host.addEventListener('pointerleave',leave,{passive:true});
   new ResizeObserver(resize).observe(host);
