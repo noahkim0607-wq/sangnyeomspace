@@ -45,13 +45,14 @@
     ctx.clearRect(0, 0, width, height);
     const t = frame * .008;
     const morph = (Math.sin(scroll * .004 + t * .12) + 1) / 2;
-    const yaw = Math.sin(t * .22 + scroll * .001) * .22;
+    const yaw = pointer.active ? ((pointer.x / Math.max(1,width)) - .5) * .38 : 0;
+    const pitch = pointer.active ? ((pointer.y / Math.max(1,height)) - .5) * .16 : 0;
     const scale = Math.min(width * .92, height * 1.05);
     const projected = particles.map(p => {
       const rx = p.x * Math.cos(yaw) - p.z * Math.sin(yaw);
       const rz = p.x * Math.sin(yaw) + p.z * Math.cos(yaw);
       const perspective = 1 / (1.16 - rz * .38);
-      return { p, x: width * .5 + rx * scale * perspective, y: height * .49 + p.y * scale * perspective, z: rz, perspective };
+      return { p, x: width * .5 + rx * scale * perspective, y: height * .49 + (p.y * Math.cos(pitch) - rz * Math.sin(pitch)) * scale * perspective, z: rz, perspective };
     }).sort((a,b) => a.z - b.z);
     // Draw delicate gyri-like curves across both lobes.
     ctx.save(); ctx.translate(width * .5, height * .49); ctx.rotate(yaw * .22);
@@ -70,7 +71,7 @@
       const dx = x - width * .5, dy = y - height * .49;
       if (pointer.active) {
         const px = x - pointer.x, py = y - pointer.y, dist = Math.hypot(px, py);
-        if (dist < 72 && dist > 1) { const force = (72 - dist) / 72 * 2.1; x; p.vx += px / dist * force; p.vy += py / dist * force; }
+        if (dist < 72 && dist > 1) { p.phase += (72-dist)/72*.018; }
       }
       p.vx *= .91; p.vy *= .91;
       for (let j = i + 1; j < Math.min(projected.length, i + 24); j++) {
