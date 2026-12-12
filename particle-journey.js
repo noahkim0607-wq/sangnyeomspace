@@ -22,7 +22,7 @@
     canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
     canvas.style.width = width + 'px'; canvas.style.height = height + 'px';
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = Math.min(1100, Math.max(520, Math.round(width * height / 250)));
+    const count = Math.min(440, Math.max(260, Math.round(width * height / 620)));
     particles.length = 0;
     for (let i = 0; i < count; i++) {
       // Sample two rounded hemispheres as a softly lit, 3D brain silhouette.
@@ -72,7 +72,7 @@
         if (dist < 72 && dist > 1) { const force = (72 - dist) / 72 * 2.1; x; p.vx += px / dist * force; p.vy += py / dist * force; }
       }
       p.vx *= .91; p.vy *= .91;
-      for (let j = i + 1; j < projected.length; j++) {
+      for (let j = i + 1; j < Math.min(projected.length, i + 24); j++) {
         const q=projected[j], ax=x-q.x, ay=y-q.y, d=Math.hypot(ax,ay);
         if (d < 15 && Math.abs(z-q.z) < .08) { ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(q.x,q.y); ctx.strokeStyle=`rgba(149,174,189,${(1-d/15)*.12})`; ctx.lineWidth=.45; ctx.stroke(); }
       }
