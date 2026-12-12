@@ -4,6 +4,7 @@
   if (!host || host.dataset.particleReady) return;
   host.dataset.particleReady = 'true';
   host.classList.add('particle-world');
+  const caption=document.createElement('div');caption.className='reference-brain-caption';caption.innerHTML='<strong>상념공간</strong><span>생각이 사람을 만나도록</span>';host.append(caption);
   const canvas = document.createElement('canvas');
   canvas.className = 'particle-journey-canvas';
   canvas.setAttribute('aria-hidden', 'true');
