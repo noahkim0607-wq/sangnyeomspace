@@ -151,3 +151,29 @@ body.reference-hero-open .sidebar,body.reference-hero-open .topbar,body.referenc
  .world-stage>.world-top-label{top:18px!important;left:20px!important}
  .world-stage .map-focus.node-preview{bottom:88px!important}
 }
+
+/* Black field, soft white light, and dissolved edges across the whole app. */
+:root{--space-bg:#000;--space-ink:#f4f4f4;--space-muted:#a7a7a7}
+html,body,.app-shell,.main,.view{background:#000!important;color:#f2f2f2!important}
+body,.app-shell,.reference-hero,.reference-hero .social-world.world-stage{background:#000!important}
+.reference-hero:after{background:radial-gradient(ellipse at 50% 47%,transparent 42%,#0005 78%,#000a 100%)!important}
+.sidebar,.topbar,.mobile-nav{background:linear-gradient(180deg,#050505e8,#000e)!important;border-color:#ffffff0d!important;backdrop-filter:blur(28px)!important}
+.app-shell:before,.app-shell:after{opacity:.1!important}
+.world-stage .world-roads path{stroke:#fff!important;opacity:.1!important;filter:blur(1.5px) drop-shadow(0 0 8px #fff8)!important}
+.world-stage .world-roads path.near-link.is-visible{opacity:.34!important}
+.world-stage .world-person .node-name{color:#f5f5f5!important;text-shadow:0 0 16px #fff9,0 0 32px #fff5!important}
+.world-stage .world-person:before{background:radial-gradient(circle,#ffffff55,#ffffff18 38%,transparent 74%)!important;filter:blur(18px)!important}
+.world-stage .world-person .neuron{filter:drop-shadow(0 0 11px #fff7) drop-shadow(0 12px 22px #000)!important}
+.world-stage .world-person.selected-node{filter:drop-shadow(0 0 24px #fff)!important}
+.world-stage .island{color:#eee!important;text-shadow:0 0 16px #fff9!important}
+.world-stage .map-focus.node-preview{background:radial-gradient(ellipse at center,#171717d9 0%,#080808a8 56%,transparent 100%)!important;border:0!important;box-shadow:0 18px 70px #000c!important;border-radius:28px!important}
+.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene,.friend-village-map,.daily-card-bottom,.thought-footer,.profile-topic,.tag,.agora-tabs,.agora-tab.active{background:linear-gradient(145deg,#141414d9,#050505c9)!important;border:1px solid #ffffff0c!important;border-radius:28px!important;box-shadow:0 24px 70px #000d,inset 0 1px 0 #ffffff0c!important;backdrop-filter:blur(26px)!important}
+.daily-card,.profile-world-card,.village-board,.room-house,.public-thought,.friend-thought-card,.admin-feature-card,.admin-tool-card{overflow:hidden}
+.daily-card:before,.profile-world-card:before,.village-board:before,.room-house:before,.public-thought:before{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;background:radial-gradient(ellipse at 20% 0%,#ffffff12,transparent 48%);opacity:.7}
+.primary-button,.quiet-button,.soft-outline,.small-link,.profile-primary,.profile-secondary,.modal-submit,.room-compose button,.village-board-foot button,.public-thought-bottom button,.friend-remove,.admin-toggle,.icon-button,.mobile-nav button{border:1px solid #ffffff20!important;border-radius:999px!important;background:#ffffff08!important;color:#f5f5f5!important;box-shadow:0 0 24px #ffffff08,inset 0 1px #ffffff1c!important;backdrop-filter:blur(18px)!important}
+.primary-button:hover,.quiet-button:hover,.soft-outline:hover,.small-link:hover,.profile-primary:hover,.profile-secondary:hover,.modal-submit:hover{background:#ffffff16!important;box-shadow:0 0 32px #ffffff20,inset 0 1px #ffffff3a!important}
+.nav-item,.mobile-nav button{color:#aaa!important}.nav-item.active{color:#fff!important;background:#ffffff0a!important;border-radius:999px!important}
+.form-input,.form-textarea,.form-select,.discovery-search{background:#050505b8!important;border:1px solid #ffffff14!important;border-radius:18px!important;color:#f4f4f4!important;box-shadow:inset 0 1px 12px #0009!important}
+.modal-backdrop{background:#000b!important;backdrop-filter:blur(22px)!important}
+.world-stage .map-zoom{border-radius:50%!important;background:#ffffff13!important;box-shadow:0 0 26px #ffffff12!important}
+@media(max-width:780px){.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene,.friend-village-map{border-radius:22px!important}}
