@@ -35,7 +35,7 @@
   const nodes=document.querySelector('#worldNodes');
   nodes?.addEventListener('click',selectNode,true);
   nodes?.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){const n=event.target.closest('.world-person');if(n&&world.dataset.selectedPerson!==n.dataset.person)selectNode(event)}},true);
-  document.querySelector('#worldNodes')?.addEventListener('click',event=>{if(!event.target.closest('.world-person')){world.dataset.selectedPerson='';world.querySelectorAll('.selected-node').forEach(el=>el.classList.remove('selected-node'));document.querySelector('#mapFocus')?.classList.remove('node-preview')}});
+  document.querySelector('#worldNodes')?.addEventListener('click',event=>{if(!event.target.closest('.world-person')){world.dataset.selectedPerson='';world.querySelectorAll('.selected-node').forEach(el=>el.classList.remove('selected-node'));(()=>{const preview=document.querySelector('#mapFocus');if(preview){preview.classList.remove('node-preview');preview.hidden=true}})()}});
   const observer=new IntersectionObserver(([entry])=>document.body.classList.toggle('reference-hero-open',entry.isIntersecting),{threshold:.55});
   observer.observe(hero);
   const date=document.querySelector('#heroTodayDate');if(date)date.textContent=new Intl.DateTimeFormat('ko-KR',{month:'long',day:'numeric',weekday:'short'}).format(new Date());
