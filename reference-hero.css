@@ -1,11 +1,38 @@
-/* Full-screen particle opening, then the complete app continues below. */
-.reference-hero{position:relative;isolation:isolate;display:block;width:100vw;height:100svh;min-height:620px;left:50%;transform:translateX(-50%);margin-left:0;overflow:hidden;background:#090a0b!important;color:#e8e8e5!important;border:0;}
-.reference-hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 44%,transparent 20%,rgba(7,8,9,.12) 57%,rgba(7,8,9,.72) 100%)}
-.hero-brain-canvas{position:absolute;inset:0;z-index:0;width:100%;height:100%;display:block;pointer-events:none}
-.hero-topline{position:absolute;z-index:2;top:26px;left:clamp(25px,5vw,84px);right:clamp(25px,5vw,84px);display:flex;justify-content:space-between;color:#85898c;font-size:9px;letter-spacing:.17em}
-.hero-copy{position:absolute;z-index:2;left:clamp(25px,5vw,84px);right:clamp(25px,5vw,84px);bottom:clamp(56px,8vh,100px);display:flex;align-items:baseline;justify-content:space-between;gap:20px;pointer-events:none}.hero-copy strong{font-size:clamp(30px,4vw,56px);font-weight:350;letter-spacing:-.075em;color:#e5e5e2}.hero-copy span{font-size:clamp(15px,2vw,27px);font-weight:350;letter-spacing:-.055em;color:#d1d2d0}
-.hero-scroll{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:8px 12px;border:0;background:transparent;color:#777c7f;font-size:9px;cursor:pointer}.hero-scroll i{position:relative;width:1px;height:23px;background:#686d70}.hero-scroll i:after{content:"";position:absolute;left:-2px;bottom:0;width:5px;height:5px;border-right:1px solid #bfc1c0;border-bottom:1px solid #bfc1c0;transform:rotate(45deg)}
-body.reference-hero-open .sidebar,body.reference-hero-open .topbar,body.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .25s,visibility .25s}body.reference-hero-open .main{padding-top:0!important}.reference-hero-open .reference-hero{margin-top:0}
-#view-today>.welcome-row{margin-top:54px}
-@media(max-width:780px){.reference-hero{width:100vw;left:50%;transform:translateX(-50%);margin-left:0;height:100svh;min-height:560px}.hero-topline{top:20px;left:20px;right:20px;font-size:7px}.hero-copy{left:20px;right:20px;bottom:68px;align-items:flex-start;flex-direction:column;gap:5px}.hero-copy strong{font-size:36px}.hero-copy span{font-size:17px}.hero-scroll{bottom:16px}.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important}#view-today>.welcome-row{margin-top:35px}}
-@media(prefers-reduced-motion:reduce){.hero-brain-canvas{opacity:.8}.reference-hero-open .sidebar,.reference-hero-open .topbar,.reference-hero-open .mobile-nav{transition:none}}
+/* Full-viewport connection map: the dotted brain and live neuron graph share one stage. */
+.reference-hero{position:relative;isolation:isolate;display:block;width:100vw;height:100svh;min-height:560px;left:50%;transform:translateX(-50%);overflow:hidden;background:#090a0b!important;color:#eee!important;border:0}
+.reference-hero:after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,transparent 27%,rgba(0,0,0,.18) 70%,rgba(0,0,0,.58) 100%)}
+.reference-hero>.hero-brain-canvas{display:none}
+.hero-topline{position:absolute;z-index:8;top:24px;left:clamp(22px,4vw,64px);right:clamp(22px,4vw,64px);display:flex;justify-content:space-between;color:#989b9d;font-size:9px;letter-spacing:.17em;pointer-events:none}
+.hero-copy{position:absolute;z-index:8;left:clamp(22px,4vw,64px);right:clamp(22px,4vw,64px);bottom:27px;display:flex;align-items:baseline;justify-content:space-between;gap:20px;pointer-events:none}.hero-copy strong{font-size:clamp(25px,3vw,42px);font-weight:350;letter-spacing:-.075em;color:#eee}.hero-copy span{font-size:clamp(13px,1.5vw,19px);font-weight:350;letter-spacing:-.04em;color:#bfc1c2}
+.hero-scroll{position:absolute;z-index:9;left:50%;bottom:13px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:7px 10px;border:0;background:transparent;color:#aeb0b1;font-size:9px;cursor:pointer}.hero-scroll i{width:1px;height:18px;background:#737779}
+.reference-hero .social-world.world-stage{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#090a0b!important;overflow:hidden}
+.reference-hero .social-world:before{background:radial-gradient(ellipse at 50% 47%,transparent 26%,rgba(0,0,0,.08) 63%,rgba(0,0,0,.48) 100%)!important}
+.world-stage>.particle-journey-canvas{z-index:0!important;opacity:1!important}
+.world-stage>.world-roads{position:absolute;inset:0;z-index:2;pointer-events:none}
+.world-stage>.world-islands{z-index:3}.world-stage>.world-nodes{position:absolute;inset:0;z-index:4}
+.world-stage>.world-top-label{z-index:8!important;top:24px!important;left:clamp(22px,4vw,64px)!important;color:#eee!important;font-size:10px!important;letter-spacing:.06em}
+.world-stage .world-top-label small{display:block;margin-top:6px;color:#a7aaac!important;font-size:8px!important;letter-spacing:.04em}
+.world-stage .world-caption{display:none!important}
+.world-stage .world-person{opacity:.82;transition:opacity .22s ease,scale .22s ease,filter .22s ease;transform-origin:center;touch-action:manipulation}
+.world-stage .world-person.selected-node{z-index:20!important;scale:1.8;opacity:1!important;filter:drop-shadow(0 0 12px #ffffff70)!important}
+.world-stage .world-person.selected-node .node-name{opacity:1!important;visibility:visible!important}
+.world-stage .world-person .node-name{background:#111!important;border:1px solid #7c7f81!important;color:#fff!important}
+.world-stage .world-person.me-node{opacity:1!important;scale:1.12}
+.world-stage .world-roads path{stroke:#aaa!important;opacity:.25!important}
+.world-stage .world-roads path.near-link.is-visible{stroke:#eee!important;opacity:.68!important}
+.world-stage .island{background:#111d!important;border-color:#555!important;color:#ddd!important;box-shadow:none!important}
+.world-stage .island strong{color:#eee!important}.world-stage .island small{color:#aaa!important}
+.world-stage .map-focus.node-preview{position:absolute!important;left:50%!important;bottom:78px!important;top:auto!important;right:auto!important;transform:translateX(-50%);z-index:9!important;width:min(410px,calc(100% - 36px));padding:15px 17px!important;border:1px solid #686b6d!important;border-radius:2px!important;background:#090a0bf2!important;color:#eee!important;box-shadow:none!important;backdrop-filter:blur(12px)}
+.world-stage .map-focus.node-preview:after{content:"뉴런을 한 번 더 누르면 프로필이 열려요";display:block;margin-top:10px;color:#aaa;font-size:9px;letter-spacing:.02em}
+.world-stage .map-focus.node-preview>p{margin:10px 0 0!important;color:#ddd!important;font-size:13px!important;line-height:1.55}
+.world-stage .map-focus.node-preview .map-focus-head b{color:#fff!important}.world-stage .map-focus.node-preview .map-focus-head small{color:#aaa!important}
+.world-stage .map-focus.node-preview .map-focus-avatar{width:34px;height:34px;border-radius:50%;overflow:hidden}
+.world-stage .map-zoom{position:absolute!important;z-index:9!important;right:clamp(20px,4vw,62px)!important;bottom:25px!important;background:transparent!important;border:0!important;color:#bbb!important;box-shadow:none!important}
+.world-stage .focus-reset{z-index:9!important;background:#111!important;color:#eee!important;border-color:#555!important}
+body.reference-hero-open .sidebar,body.reference-hero-open .topbar,body.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .2s,visibility .2s}
+body.reference-hero-open .main{padding-top:0!important}
+#view-today>.welcome-row{margin-top:45px}
+.daily-card,.daily-prompt-card,.thought-card,.social-world,.friend-village-map,.village-board,.room-house,.public-thought,.profile-world-card,.modal,.village-summary,.friend-village-bottom,.upload-card,.map-focus,.admin-feature-card,.admin-tool-card{box-shadow:none!important}
+.primary-button,.quiet-button,.soft-outline,.small-link,.map-zoom,.focus-reset,.profile-primary,.profile-secondary,.modal-submit,.room-compose button,.village-board-foot button,.public-thought-bottom button,.friend-remove,.admin-toggle,.top-actions button,.icon-button,.mobile-nav button{border-radius:2px!important}
+@media(max-width:780px){.reference-hero{height:100svh;min-height:530px}.hero-topline{top:17px;left:18px;right:18px;font-size:7px}.world-stage>.world-top-label{top:17px!important;left:18px!important}.world-stage .world-top-label small{font-size:7px!important}.hero-copy{left:18px;right:18px;bottom:24px;align-items:flex-start;flex-direction:column;gap:4px}.hero-copy strong{font-size:30px}.hero-copy span{font-size:13px}.hero-scroll{bottom:8px}.world-stage .map-focus.node-preview{bottom:74px!important}.world-stage .map-zoom{right:14px!important;bottom:17px!important}.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important}#view-today>.welcome-row{margin-top:30px}}
+@media(prefers-reduced-motion:reduce){.reference-hero-open .sidebar,.reference-hero-open .topbar,.reference-hero-open .mobile-nav{transition:none}.world-stage .world-person{transition:none!important}}
