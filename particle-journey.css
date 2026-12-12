@@ -7,3 +7,5 @@
 .particle-world .world-roads path{stroke:#91a7b4!important;opacity:.32!important}.particle-world .world-person .node-name{background:#202a31ed!important;border-color:#62737d!important;color:#eef1f2!important}.particle-world .island{background:#1d2a32e8!important;border-color:#566a77!important}.particle-world .island strong{color:#e3c5a9!important}.particle-world .island small{color:#afbbc1!important}.particle-world .map-focus{background:#1b262ded!important;border-color:#788994!important;color:#f4f4f1!important}.particle-world .map-focus>p,.particle-world .map-focus-head b{color:#f4f4f1!important}.particle-world .map-focus-head small{color:#b4c0c6!important}.particle-world .map-zoom,.particle-world .focus-reset{background:#202c34!important;color:#f4f4f1!important;border-color:#657782!important}.particle-world .world-caption{color:#c2cbd0!important}
 @media(max-width:780px){.particle-world{height:430px!important}.particle-journey-canvas{opacity:.82}}
 @media(prefers-reduced-motion:reduce){.particle-journey-canvas{opacity:.38}}
+
+/* Pointillist brain rendering is elevated in reference-hero.css. */
