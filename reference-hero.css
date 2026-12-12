@@ -81,3 +81,26 @@ body,.app-shell,.main,.view{background-color:#08090a!important}
 @keyframes connection-drift{to{stroke-dashoffset:-220}}
 @media(max-width:780px){.world-stage .world-person{animation-duration:10s}.view:not(#view-today){background-size:auto,19px 19px}.daily-card:hover,.profile-world-card:hover,.village-board:hover,.room-house:hover,.public-thought:hover,.friend-thought-card:hover,.admin-feature-card:hover,.admin-tool-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.world-stage .world-person,.world-stage .world-person:before,.world-stage .world-roads path{animation:none!important}.daily-card,.profile-world-card,.village-board,.room-house,.public-thought,.friend-thought-card,.admin-feature-card,.admin-tool-card,.primary-button,.quiet-button,.soft-outline,.modal-submit{transition:none!important}.world-stage .world-roads{filter:blur(1px)}}
+
+/* One quiet monochrome universe across every app view. */
+body{background:#070809!important}
+.app-shell{position:relative;isolation:isolate;background:transparent!important}
+.app-shell:before,.app-shell:after{content:"";position:fixed;inset:0;pointer-events:none}
+.app-shell:before{z-index:0;opacity:.36;background-image:radial-gradient(1px 1px at 8% 16%,#f3f4f4 45%,transparent 100%),radial-gradient(1px 1px at 67% 29%,#d7d9da 45%,transparent 100%),radial-gradient(1.2px 1.2px at 44% 78%,#fff 45%,transparent 100%),radial-gradient(.8px .8px at 91% 68%,#d4d6d7 45%,transparent 100%),radial-gradient(ellipse at 72% 16%,#c7cbd018 0%,transparent 40%),radial-gradient(ellipse at 20% 86%,#b5b8bc12 0%,transparent 42%);background-size:191px 173px,263px 231px,307px 281px,229px 197px,100% 100%,100% 100%;animation:universe-drift 110s linear infinite}
+.app-shell:after{z-index:0;opacity:.22;background:radial-gradient(ellipse at 50% 15%,#dfe2e40c 0%,transparent 46%),radial-gradient(ellipse at 85% 75%,#dfe2e409 0%,transparent 36%);filter:blur(34px);animation:nebula-breathe 18s ease-in-out infinite alternate}
+.sidebar,.main,.topbar,.mobile-nav{position:relative;z-index:1}
+.sidebar{background:linear-gradient(180deg,#111315dc,#090a0bdc)!important;border-color:#ffffff12!important;backdrop-filter:blur(24px) saturate(.45)}
+.main,.view{background:transparent!important}
+.topbar{background:linear-gradient(180deg,#111315b8,#090a0b8c)!important;border-color:#ffffff12!important;backdrop-filter:blur(24px) saturate(.45)}
+.mobile-nav{background:#0b0c0dd9!important;border-color:#ffffff16!important;backdrop-filter:blur(24px) saturate(.5)}
+.view:not(#view-today){background-color:transparent!important;background-image:radial-gradient(ellipse at 78% 4%,#e0e2e407 0%,transparent 38%),radial-gradient(#ffffff0a .65px,transparent .85px)!important;background-size:auto,27px 27px!important;background-attachment:fixed!important}
+.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene,.friend-village-map{border:1px solid #ffffff16!important;background:linear-gradient(145deg,#242629dc,#101113d9)!important;backdrop-filter:blur(20px) saturate(.42)!important;box-shadow:0 24px 62px #000a,inset 0 1px 0 #ffffff19,inset 0 -1px 0 #000!important}
+.section-title h2,.welcome-row h1,.daily-thought>p,.profile-world-info h2,.village-board-head h3,.room-house-copy h4{font-family:Orbitron,Pretendard,sans-serif!important;letter-spacing:-.045em}
+.eyebrow,.world-top-label,.world-stage .world-top-label small,.live-pill,.tag,.profile-level-chip,.login-brand,.gate-step,.hero-topline{font-family:Orbitron,Pretendard,sans-serif!important;letter-spacing:.06em}
+.primary-button,.quiet-button,.soft-outline,.small-link,.profile-primary,.profile-secondary,.modal-submit,.room-compose button,.village-board-foot button,.public-thought-bottom button,.friend-remove,.admin-toggle,.icon-button,.mobile-nav button{border-color:#ffffff24!important;background:linear-gradient(145deg,#303235,#111214)!important;color:#eee!important}
+.nav-item{color:#b9bbbd!important}.nav-item.active{background:linear-gradient(145deg,#ffffff1b,#ffffff08)!important;color:#fff!important}
+.form-input,.form-textarea,.form-select,.discovery-search,.login-card input,.memo-paper textarea{background:#0c0d0fdd!important;border-color:#ffffff24!important;color:#f0f0ee!important}
+.modal-backdrop{background:#020304b8!important;backdrop-filter:blur(16px)!important}
+@keyframes universe-drift{to{background-position:191px 173px,-263px 231px,307px -281px,-229px 197px,0 0,0 0}}
+@keyframes nebula-breathe{from{opacity:.12;transform:scale(1)}to{opacity:.28;transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.app-shell:before,.app-shell:after{animation:none!important}}
