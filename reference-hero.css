@@ -37,3 +37,47 @@ body.reference-hero-open .main{padding-top:0!important}
 @media(max-width:780px){.reference-hero{height:100svh;min-height:530px}.hero-topline{top:17px;left:18px;right:18px;font-size:7px}.world-stage>.world-top-label{top:17px!important;left:18px!important}.world-stage .world-top-label small{font-size:7px!important}.hero-copy{left:18px;right:18px;bottom:24px;align-items:flex-start;flex-direction:column;gap:4px}.hero-copy strong{font-size:30px}.hero-copy span{font-size:13px}.hero-scroll{bottom:8px}.world-stage .map-focus.node-preview{bottom:74px!important}.world-stage .map-zoom{right:14px!important;bottom:17px!important}.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important}#view-today>.welcome-row{margin-top:30px}}
 @media(prefers-reduced-motion:reduce){.reference-hero-open .sidebar,.reference-hero-open .topbar,.reference-hero-open .mobile-nav{transition:none}.world-stage .world-person{transition:none!important}}
 body.reference-hero-open #view-today.view{padding-top:0!important}#view-today>.world-heading{display:none!important}
+
+
+/* Diffuse, dimensional space: the original stippled brain remains the anchor. */
+.reference-hero{background:radial-gradient(ellipse at 50% 46%,#151719 0%,#0b0c0e 46%,#050607 100%)!important}
+.reference-hero:after{background:radial-gradient(ellipse at 50% 48%,transparent 48%,rgba(0,0,0,.12) 82%,rgba(0,0,0,.36) 100%)!important;mix-blend-mode:multiply}
+.reference-hero .social-world:before{inset:-12%!important;background:radial-gradient(ellipse at 50% 48%,rgba(218,222,226,.09),rgba(90,95,100,.035) 32%,transparent 67%)!important;filter:blur(26px)}
+.world-stage>.world-roads{opacity:.74;filter:blur(1.5px);mask-image:radial-gradient(ellipse at 50% 50%,#000 27%,#0009 55%,transparent 88%)}
+.world-stage .world-roads path{stroke:#c7cbce!important;stroke-width:1.15!important;stroke-dasharray:17 38!important;stroke-linecap:round;opacity:.2!important;filter:drop-shadow(0 0 7px #e5e8eb88);animation:connection-drift 19s linear infinite}
+.world-stage .world-roads path:nth-child(2n){animation-duration:27s;animation-direction:reverse;opacity:.12!important}
+.world-stage .world-roads path.near-link.is-visible{stroke:#f3f4f3!important;opacity:.5!important;filter:drop-shadow(0 0 11px #fff)}
+.world-stage .world-person{translate:0 0;animation:neuron-float 8s ease-in-out infinite;filter:drop-shadow(0 7px 15px #000b) drop-shadow(0 0 8px #dedede30)!important}
+.world-stage .world-person:nth-child(3n){animation-duration:10.5s;animation-delay:-3.2s}
+.world-stage .world-person:nth-child(4n){animation-duration:12s;animation-delay:-5.6s}
+.world-stage .world-person:nth-child(5n){animation-duration:9.3s;animation-delay:-1.7s}
+.world-stage .world-person.me-node{animation:none;filter:drop-shadow(0 0 20px #f4f4f455)!important}
+.world-stage .world-person:before{content:"";position:absolute;inset:-35%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(235,237,238,.28),rgba(198,202,206,.1) 35%,transparent 72%);filter:blur(12px);opacity:.55;animation:neuron-aura 5s ease-in-out infinite}
+.world-stage .world-person .neuron{overflow:visible;filter:drop-shadow(0 3px 8px #fff4) drop-shadow(0 12px 16px #000b);transform:perspective(320px) rotateY(-7deg) rotateX(5deg);transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .5s}
+.world-stage .world-person:hover .neuron,.world-stage .world-person.selected-node .neuron{transform:perspective(320px) rotateY(0) rotateX(0) translateZ(22px);filter:drop-shadow(0 0 15px #fff9) drop-shadow(0 12px 18px #000)}
+.world-stage .world-person .node-name{border:0!important;background:transparent!important;color:#efefef!important;text-shadow:0 0 12px #fff8,0 3px 12px #000!important;filter:blur(.65px);opacity:.65;transition:opacity .3s,filter .3s}
+.world-stage .world-person:hover .node-name,.world-stage .world-person.selected-node .node-name{filter:none;opacity:1}
+.world-stage .world-person.selected-node{scale:2.05;filter:drop-shadow(0 0 25px #fff9)!important}
+.world-stage .island{border:0!important;background:transparent!important;box-shadow:none!important;filter:blur(.45px);opacity:.38;text-shadow:0 0 15px #fff9}
+.world-stage .island strong{color:#f1f1f1!important}.world-stage .island small{color:#bfc1c2!important}
+.world-stage .map-focus.node-preview{border:0!important;background:radial-gradient(ellipse at 50% 20%,#303235c9,#15161798 55%,transparent 100%)!important;box-shadow:0 18px 52px #0009,inset 0 1px 0 #ffffff16!important;backdrop-filter:blur(20px) saturate(.7)!important;transform:translateX(-50%) perspective(700px) rotateX(3deg)!important}
+.world-stage .map-focus.node-preview:after{color:#c6c8c9!important;text-shadow:0 0 10px #fff5}
+body,.app-shell,.main,.view{background-color:#08090a!important}
+.view:not(#view-today){background-image:radial-gradient(ellipse at 75% 0%,#1b1d20 0%,transparent 36%),radial-gradient(#ffffff0b .65px,transparent .8px);background-size:auto,25px 25px;background-attachment:fixed}
+.main{perspective:1500px;transform-style:preserve-3d}
+.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene{transform-style:preserve-3d;background:linear-gradient(145deg,#292b2edc,#111214e8)!important;border-color:#ffffff12!important;box-shadow:0 22px 55px #000a,0 2px 4px #000,inset 0 1px 0 #ffffff18,inset 0 -1px 0 #000!important;backdrop-filter:blur(18px) saturate(.55)}
+.daily-card,.profile-world-card,.village-board,.room-house,.public-thought,.friend-thought-card,.admin-feature-card,.admin-tool-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.daily-card:hover,.profile-world-card:hover,.village-board:hover,.room-house:hover,.public-thought:hover,.friend-thought-card:hover,.admin-feature-card:hover,.admin-tool-card:hover{transform:perspective(950px) translateY(-5px) rotateX(1.2deg) rotateY(-.5deg);box-shadow:0 32px 70px #000c,0 3px 5px #000,inset 0 1px 0 #ffffff24!important}
+.profile-character,.profile-neuron-wrap,.main-avatar,.daily-avatar-wrap,.friend-face,.public-face,.invite-face,.house-person,.seated-person>span{filter:drop-shadow(0 12px 18px #000b) drop-shadow(0 0 12px #eee2);transform-style:preserve-3d}
+.neuron{overflow:visible;filter:drop-shadow(0 4px 8px #fff3) drop-shadow(0 14px 17px #000b)}
+.modal-backdrop{background:#020304bb!important;backdrop-filter:blur(12px)!important}
+.modal,.room-interior,.profile-cover{transform-style:preserve-3d;box-shadow:0 32px 90px #000d,inset 0 1px 0 #ffffff24!important}
+.room-table{transform:perspective(600px) rotateX(12deg) translateZ(20px);box-shadow:0 24px 34px #000b,inset 0 2px 5px #ffffff27!important}
+.house-art,.house-illustration{filter:drop-shadow(0 13px 16px #000b);transform:perspective(480px) rotateX(4deg) translateZ(12px)}
+.primary-button,.quiet-button,.soft-outline,.small-link,.map-zoom,.focus-reset,.profile-primary,.profile-secondary,.modal-submit,.room-compose button,.village-board-foot button,.public-thought-bottom button,.friend-remove,.admin-toggle,.top-actions button,.icon-button,.mobile-nav button{transform:translateZ(7px);box-shadow:0 5px 0 #050607,0 10px 22px #0009,inset 0 1px 0 #ffffff33!important;transition:transform .2s,box-shadow .2s}
+.primary-button:hover,.quiet-button:hover,.soft-outline:hover,.small-link:hover,.map-zoom:hover,.focus-reset:hover,.profile-primary:hover,.profile-secondary:hover,.modal-submit:hover,.room-compose button:hover,.village-board-foot button:hover,.public-thought-bottom button:hover,.friend-remove:hover,.admin-toggle:hover,.top-actions button:hover,.icon-button:hover{transform:translateY(-2px) translateZ(10px);box-shadow:0 7px 0 #050607,0 15px 28px #000b,inset 0 1px 0 #ffffff4a!important}
+@keyframes neuron-float{0%,100%{translate:0 0}25%{translate:3px -8px}62%{translate:-2px -3px}}
+@keyframes neuron-aura{0%,100%{opacity:.25;scale:.88}50%{opacity:.72;scale:1.18}}
+@keyframes connection-drift{to{stroke-dashoffset:-220}}
+@media(max-width:780px){.world-stage .world-person{animation-duration:10s}.view:not(#view-today){background-size:auto,19px 19px}.daily-card:hover,.profile-world-card:hover,.village-board:hover,.room-house:hover,.public-thought:hover,.friend-thought-card:hover,.admin-feature-card:hover,.admin-tool-card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.world-stage .world-person,.world-stage .world-person:before,.world-stage .world-roads path{animation:none!important}.daily-card,.profile-world-card,.village-board,.room-house,.public-thought,.friend-thought-card,.admin-feature-card,.admin-tool-card,.primary-button,.quiet-button,.soft-outline,.modal-submit{transition:none!important}.world-stage .world-roads{filter:blur(1px)}}
