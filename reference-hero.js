@@ -5,6 +5,7 @@
   const oldCanvas=hero.querySelector('.hero-brain-canvas');oldCanvas?.remove();
   hero.append(world);
   world.classList.add('world-stage');
+  const mapLabel=world.querySelector('.world-top-label>span');if(mapLabel)mapLabel.textContent='오늘의 연결 · 생각의 지도';
   const scrollButton=hero.querySelector('.hero-scroll');
   if(scrollButton){
     scrollButton.innerHTML='<span>오늘의 한 줄</span><i></i>';
