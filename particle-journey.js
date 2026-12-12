@@ -35,7 +35,7 @@
   }
   function render(){
     if(!visible||document.hidden){raf=0;return}
-    const t=frame/60,cx=width*.5,cy=height*.49;
+    const t=frame/60,cx=width*.5+Math.sin(t*.34)*width*.012,cy=height*.49+Math.sin(t*.48)*height*.022;
     ctx.fillStyle='rgba(7,8,9,.29)';ctx.fillRect(0,0,width,height);
     ctx.save();ctx.globalCompositeOperation='screen';
     glow(width*(.49+Math.sin(t*.12)*.025),height*.49,Math.min(width,height)*.47,.075);
@@ -52,10 +52,10 @@
       if(s.r>.72&&tw>.85){ctx.shadowColor='rgba(240,240,240,.6)';ctx.shadowBlur=5;ctx.fill();ctx.shadowBlur=0}
     }
     ctx.restore();
-    const targetYaw=pointer.active?(pointer.x/Math.max(1,width)-.5)*.36:0;
-    const targetPitch=pointer.active?(pointer.y/Math.max(1,height)-.5)*.17:0;
+    const targetYaw=pointer.active?(pointer.x/Math.max(1,width)-.5)*.36:Math.sin(t*.22)*.055;
+    const targetPitch=pointer.active?(pointer.y/Math.max(1,height)-.5)*.17:Math.cos(t*.19)*.035;
     yaw+=(targetYaw-yaw)*.035;pitch+=(targetPitch-pitch)*.035;
-    const breathe=1+Math.sin(t*.36)*.012;
+    const breathe=1+Math.sin(t*.36)*.025;
     const scale=Math.min(width*.72,height*.86)*breathe;
     const projected=particles.map(p=>{
       const driftX=Math.sin(t*.32+p.phase)*.0015,driftY=Math.cos(t*.28+p.phase)*.0015;
