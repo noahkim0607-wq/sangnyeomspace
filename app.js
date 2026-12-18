@@ -24,7 +24,7 @@ function neuron(color='#b8c8d5',photo='',compact=false){
  return '<svg class="neuron'+(compact?' neuron-compact':'')+'" viewBox="0 0 100 100" role="img" aria-label="추상 뉴런 아바타"><defs><linearGradient id="'+id+'-branch" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#a7b9ff"/><stop offset=".48" stop-color="'+accent+'"/><stop offset="1" stop-color="#c5eaff"/></linearGradient><pattern id="'+id+'-dots" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".72" fill="#fff" opacity=".7"/></pattern></defs>'+branches+orbit+center+'</svg>'
 }const palette={peach:'#FFC7AE',lilac:'#D9C8FF',green:'#BFECD8',slate:'#C8D7FF',blue:'#B7E4FF',pink:'#FFC9DE',yellow:'#FFE7A8'};
 function personAvatar(p,own=false,compact=false){let src=own?avatarImage():(p?.avatar||'');return neuron(palette[p.color]||palette.green,src,compact)}function houseSvg(color='#c7d3dc'){return `<svg viewBox="0 0 70 66" aria-hidden="true"><path d="M6 30 35 7l29 23" fill="none" stroke="#647c8e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 28v31h44V28L35 11Z" fill="${color}" stroke="#647c8e" stroke-width="2"/><path d="M29 41a6 6 0 0 1 12 0v18H29Z" fill="#eef1f3"/><rect x="18" y="34" width="8" height="8" rx="1" fill="#dce3e8"/><rect x="46" y="34" width="7" height="8" rx="1" fill="#dce3e8"/><path d="M9 60h52" stroke="#64717a" stroke-width="2" stroke-linecap="round"/></svg>`}
-let state={view:'today',focus:'me',agoraTab:'villages',topicFilter:'전체',villageIdea:'1',villageWide:false,villageDiscovering:false,villagePan:{x:0,y:0,pointerId:null,startX:0,startY:0,originX:0,originY:0,moved:false}};
+let state={view:'today',focus:'me',agoraTab:'villages',topicFilter:'전체',villageWide:false,villageDiscovering:false,villagePan:{x:0,y:0,pointerId:null,startX:0,startY:0,originX:0,originY:0,moved:false}};
 function toast(text){$('#toastText').textContent=text;$('#toast').classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2200)}
 function todayKey(){let d=new Date(Date.now()-6*60*60*1000),p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d),v=Object.fromEntries(p.map(x=>[x.type,x.value]));return v.year+'-'+v.month+'-'+v.day}
 function level(){return Math.floor(get('xp',0)/30)+1}function xpProgress(){return get('xp',0)%30}
@@ -95,50 +95,17 @@ function renderFriendVillage(){
  const houses=ids.map((id,i)=>{let p=person(id);if(!p||p.id==='me')return'';let[x,y]=positions[i%positions.length],shade=['#E5EDF5','#D3E1EF','#C5D8EA','#F1F5FA'][i%4];return '<button class="friend-house" data-friend="'+escapeHtml(id)+'" style="left:'+x+'%;top:'+y+'%"><span class="house-art">'+makeVillageHouse(shade)+'<span class="house-person">'+personAvatar(p,false,true)+'</span></span><span class="house-title">'+escapeHtml(p.name)+'의 집</span><span class="house-thought">'+escapeHtml(p.thought)+'</span></button>'}).join('');
  const suggestedHouses=suggestions.map((p,i)=>{let[x,y]=suggestionPositions[i];return '<button class="friend-house empty-house recommended-house" data-suggest="'+escapeHtml(p.id)+'" style="left:'+x+'%;top:'+y+'%"><span class="house-art">'+makeVillageHouse('#dcd9cd')+'<span class="house-person">'+personAvatar(p,false,true)+'</span></span><span class="house-title">'+escapeHtml(p.name)+' · '+(p.matchCount?'관심사 '+p.matchCount+'개 일치':'새 이웃')+'</span></button>'}).join('');
  const view=$('#view-village');
- view.classList.toggle('is-idea-2',state.villageIdea==='2');
- view.classList.toggle('is-3d-game',state.villageIdea==='2');
- document.documentElement.classList.toggle('has-village-3d',state.villageIdea==='2');
- let ideaSwitch=view.querySelector('.village-idea-switch');
- if(!ideaSwitch){
-  ideaSwitch=document.createElement('div');
-  ideaSwitch.className='village-idea-switch';
-  ideaSwitch.setAttribute('role','group');
-  ideaSwitch.setAttribute('aria-label','친구 마을 디자인 선택');
-  ideaSwitch.innerHTML='<button type="button" data-village-idea="1">2D</button><button type="button" data-village-idea="2">3D</button>';
-  view.querySelector('.village-summary').insertAdjacentElement('afterend',ideaSwitch);
- }
- ideaSwitch.querySelectorAll('[data-village-idea]').forEach(button=>{
-  const active=button.dataset.villageIdea===state.villageIdea;
-  button.classList.toggle('active',active);
-  button.setAttribute('aria-pressed',String(active));
-  button.onclick=()=>{state.villageIdea=button.dataset.villageIdea;renderFriendVillage()};
- });
  const map=$('#friendVillageMap');
  map.classList.toggle('wide',state.villageWide||state.villageDiscovering);
  map.classList.toggle('is-discovering',state.villageDiscovering);
- map.classList.toggle('is-idea-2',state.villageIdea==='2');
- map.classList.toggle('is-3d-game',state.villageIdea==='2');
  setupVillageMapPan(map);
  map.querySelector('.village-landmark')?.remove();
  if(!state.villageDiscovering){state.villagePan.x=0;state.villagePan.y=0;map.classList.remove('is-panning');map.style.setProperty('--map-pan-x','0px');map.style.setProperty('--map-pan-y','0px')}
  const mapNote=map.querySelector('.village-edge-note');
- mapNote.textContent=state.villageIdea==='2'?'클릭: 이동 · 마우스 클릭 유지+드래그: 시점 회전 · 방향키: 이동/방향 전환 · WASD: 이동 · 집 이름: 방문':state.villageDiscovering?(suggestions.length?'관심사가 가까운 이웃을 추천해요. 집을 눌러 프로필을 볼 수 있어요.':'아직 추천할 친구가 없어요. 새로운 기록자가 나타나면 여기에 보여요.'):'친구 집을 누르면 오늘의 한 줄을 볼 수 있어요';
- if(state.villageIdea==='2'){
-  $('#friendHouses').replaceChildren();
-  const roofPalette=['#6c8065','#8a705e','#657b8c','#816c7d','#8a805f'];
-  const sceneHomes=[
-   {id:'me',name:userName(),thought:get('bio','조금씩, 내 페이스로.'),color:palette[own.color]||'#BFECD8'},
-   ...ids.filter(id=>id!=='me').map(id=>{const p=person(id);return{id:p.id,name:p.name,thought:p.thought,color:palette[p.color]||'#D9C8FF'}}),
-   ...suggestions.map(p=>({id:p.id,name:p.name,thought:p.thought,color:palette[p.color]||'#D9C8FF'}))
-  ].map((home,index)=>({...home,roof:roofPalette[index%roofPalette.length]}));
-  if(window.renderFriendVillage3D)window.renderFriendVillage3D(map,{homes:sceneHomes,onArrive:openPerson});
-  else mapNote.textContent='3D 마을을 불러오는 중…';
- }else{
-  window.destroyFriendVillage3D?.(map);
-  $('#friendHouses').innerHTML=ownHouse+houses+suggestedHouses;
-  $$('[data-friend]').forEach(b=>b.onclick=()=>openPerson(b.dataset.friend));
-  $$('[data-suggest]').forEach(b=>b.onclick=()=>openPerson(b.dataset.suggest));
- }
+ mapNote.textContent=state.villageDiscovering?(suggestions.length?'관심사가 가까운 이웃을 추천해요. 집을 눌러 프로필을 볼 수 있어요.':'아직 추천할 친구가 없어요. 새로운 기록자가 나타나면 여기에 보여요.'):'친구 집을 누르면 오늘의 한 줄을 볼 수 있어요';
+ $('#friendHouses').innerHTML=ownHouse+houses+suggestedHouses;
+ $$('[data-friend]').forEach(b=>b.onclick=()=>openPerson(b.dataset.friend));
+ $$('[data-suggest]').forEach(b=>b.onclick=()=>openPerson(b.dataset.suggest));
  $('#friendThoughtList').innerHTML=ids.length?ids.map(id=>{let p=person(id);return p?'<article class="friend-thought-card"><span class="friend-face">'+personAvatar(p,false)+'</span><span><b>'+escapeHtml(p.name)+'</b><small>오늘의 한 줄 · '+(p.date?'오늘':'아직 기록 전')+'</small></span><p>“'+escapeHtml(p.thought)+'”</p><button class="friend-remove" data-remove-friend="'+escapeHtml(id)+'" aria-label="'+escapeHtml(p.name)+' 친구 해제">친구 해제</button></article>':''}).join(''):'<div class="empty-state">아직 친구가 없어요. 오늘의 생각을 남긴 실제 이용자를 친구로 추가해보세요.</div>';
  $$('[data-remove-friend]').forEach(b=>b.onclick=()=>removeFriend(b.dataset.removeFriend));
  renderFriendRequests();

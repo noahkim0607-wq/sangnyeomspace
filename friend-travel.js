@@ -1,10 +1,4 @@
 (() => {
-  const rendererScript = document.createElement('script');
-  rendererScript.src = 'friend-village-3d.js?v=first-person-v8';
-  rendererScript.onload = () => window.renderFriendVillage?.();
-  rendererScript.onerror = () => console.error('Unable to load friend-village-3d.js');
-  document.head.append(rendererScript);
-
   const map=document.querySelector('#friendVillageMap');
   if(!map)return;
   let traveling=false;
