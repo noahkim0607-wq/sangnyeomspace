@@ -45,17 +45,17 @@ body.login-page,body.note-gate{position:relative;isolation:isolate;background:#0
     <div class="memo-top"><span>오늘의 메모</span><span id="noteDate"></span></div>
     <div class="memo-rule"></div>
     <p class="memo-kicker">LOGIN COMPLETE / THOUGHT REQUIRED</p>
-    <h1 id="noteTitle">오늘 마음에 남은<br><em>한 줄을 적어주세요.</em></h1>
+    <h1 id="noteTitle">오늘의 <em>한 줄</em></h1>
     <p class="memo-help">오늘의 한 줄을 남기면, 생각 지도가 열려요.</p>
     <div id="dailyPrompt" class="prompt-slip" hidden></div>
     <label class="sr-only" for="todayThought">오늘의 한 줄</label>
-    <textarea id="todayThought" maxlength="120" rows="3" placeholder="아직 정리되지 않은 생각도 괜찮아요."></textarea>
-    <div class="memo-meta"><span>짧은 문장 하나면 충분해요.</span><span><b id="charCount">0</b> / 120</span></div>
-    <p class="safe-note">비속어나 부적절한 표현은 사용할 수 없어요.</p>
-    <div class="topic-title">가까운 주제를 골라주세요 <small>여러 개 선택할 수 있어요</small></div>
+    <textarea id="todayThought" maxlength="120" rows="3" placeholder="오늘의 한 줄을 적어주세요."></textarea>
+    <div class="memo-meta"><span><b id="charCount">0</b> / 120</span></div>
+    <p class="safe-note">부적절한 표현은 사용할 수 없어요.</p>
+    <div class="topic-title">주제</div>
     <div id="topicChoices" class="topic-choices"></div>
     <p id="noteError" class="note-error" role="alert" aria-live="polite"></p>
-    <button id="saveTodayThought" class="save-note" type="button"><span>생각 지도로 들어가기</span><span aria-hidden="true">↗</span></button>
+    <button id="saveTodayThought" class="save-note" type="button"><span>저장</span><span aria-hidden="true">↗</span></button>
     <p class="memo-foot">매일 오전 6시, 오늘의 연결이 새로 시작돼요.</p>
   </section>
   <footer class="gate-footer"><span>생각은 사람을 만나며 자라요.</span><a href="/api/logout" id="logoutLink">로그아웃</a></footer>

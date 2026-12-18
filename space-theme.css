@@ -1,0 +1,1310 @@
+:root {
+  color-scheme: dark;
+  --space-void: #050712;
+  --space-deep: #090d1b;
+  --space-panel: #10172a;
+  --space-raised: #171f36;
+  --space-line: #29334c;
+  --space-text: #edf1ff;
+  --space-muted: #9aa8c4;
+  --space-violet: #ad97ff;
+  --space-cyan: #7ce5f4;
+}
+
+html body,
+html body.theme-model1,
+html body.theme-model2,
+html body.login-page,
+html body.note-gate {
+  color: var(--space-text) !important;
+  background-color: var(--space-void) !important;
+  background-image:
+    radial-gradient(1px 1px at 12% 19%, #dce5ffb8 99%, transparent),
+    radial-gradient(1px 1px at 78% 12%, #dce5ff9c 99%, transparent),
+    radial-gradient(1.5px 1.5px at 89% 72%, #a898ffad 99%, transparent),
+    radial-gradient(1px 1px at 31% 83%, #dce5ff8a 99%, transparent),
+    radial-gradient(1px 1px at 58% 42%, #7ce5f477 99%, transparent),
+    radial-gradient(ellipse at 50% 0%, #151932 0%, #090d1b 48%, #050712 100%) !important;
+  background-attachment: fixed !important;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+html body .app-shell,
+html body .main,
+html body .view {
+  color: var(--space-text) !important;
+  background: transparent !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .app-shell,
+html body:is(.theme-model1, .theme-model2) .main,
+html body:is(.theme-model1, .theme-model2) .view {
+  color: var(--space-text) !important;
+  background: transparent !important;
+}
+
+html body .sidebar,
+html body .topbar,
+html body .mobile-nav {
+  color: var(--space-text) !important;
+  background: #080c19ed !important;
+  border-color: var(--space-line) !important;
+  backdrop-filter: blur(18px);
+}
+
+html body .brand,
+html body .brand-light,
+html body .breadcrumbs strong,
+html body .welcome-row h1,
+html body .section-title h2,
+html body .world-chip b,
+html body .mini-user b,
+html body .thought-footer b,
+html body .village-summary b,
+html body .room-house-copy h3,
+html body .room-house-copy h4,
+html body .profile-world-info h2,
+html body .admin-feature-copy h2,
+html body .admin-tool-card h3 {
+  color: var(--space-text) !important;
+}
+
+html body .breadcrumbs,
+html body .top-actions,
+html body .side-label,
+html body .nav-item,
+html body .world-chip small,
+html body .mini-user small,
+html body .world-heading p,
+html body .thought-meta,
+html body .room-house-copy p,
+html body .discovery-intro p,
+html body .profile-world-info > p {
+  color: var(--space-muted) !important;
+}
+
+html body .daily-card,
+html body .thought-card,
+html body .friend-thought-card,
+html body .public-thought,
+html body .village-summary,
+html body .friend-village-bottom,
+html body .village-board,
+html body .room-house,
+html body .profile-world-card,
+html body .profile-stats-grid > div,
+html body .upload-card,
+html body .admin-feature-card,
+html body .admin-tool-card,
+html body .friend-requests-card,
+html body .highlight-card,
+html body .thought-footer,
+html body .growth-note,
+html body .map-focus,
+html body .modal,
+html body .login-card,
+html body .recovery-panel,
+html body .memo-paper {
+  color: var(--space-text) !important;
+  background: linear-gradient(145deg, #121a2eF2, #0b1020F5) !important;
+  border: 1px solid var(--space-line) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 18px 54px #0007, 0 1px 0 #ffffff0a inset !important;
+}
+
+html body .social-world,
+html body .friend-village-map,
+html body .room-scene,
+html body .profile-cover {
+  color: var(--space-text) !important;
+  background-color: #080d1b !important;
+  background-image:
+    radial-gradient(#8a9bc51c .7px, transparent .7px),
+    radial-gradient(ellipse at 50% 50%, #27204a4d, transparent 72%) !important;
+  border-color: var(--space-line) !important;
+  border-radius: 22px !important;
+}
+
+html body .world-note,
+html body .world-chip,
+html body .island,
+html body .village-landmark,
+html body .house-title,
+html body .house-thought,
+html body .map-focus,
+html body .map-zoom,
+html body .focus-reset,
+html body .agora-tabs,
+html body .discovery-search,
+html body .admin-security-note {
+  color: var(--space-text) !important;
+  background-color: #11182beF !important;
+  border-color: var(--space-line) !important;
+}
+
+html body .primary-button,
+html body .modal-submit,
+html body .profile-primary,
+html body .room-compose button,
+html body .login-submit,
+html body .save-note,
+html body #adminQuickEdit,
+html body .admin-quick-edit {
+  color: #080b16 !important;
+  background: linear-gradient(110deg, var(--space-violet), var(--space-cyan)) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 6px 22px #8f7aff35 !important;
+}
+
+html body .quiet-button,
+html body .soft-outline,
+html body .icon-button,
+html body .map-zoom,
+html body .focus-reset,
+html body .admin-toggle,
+html body .agora-tab,
+html body .form-toggle,
+html body .back-home,
+html body .nav-item {
+  color: var(--space-muted) !important;
+  background-color: #11172a !important;
+  border-color: var(--space-line) !important;
+  border-radius: 999px !important;
+}
+
+html body .nav-item.active,
+html body .agora-tab.active {
+  color: var(--space-text) !important;
+  background: #252144 !important;
+  box-shadow: 0 0 22px #9f89ff1c !important;
+}
+
+html body .nav-item.active > span:first-child,
+html body .welcome-row h1 em,
+html body .growth-num,
+html body .growth-label b,
+html body .profile-level-line,
+html body .stat-inline b,
+html body .thought-meta button,
+html body .world-note strong,
+html body a {
+  color: var(--space-violet) !important;
+}
+
+html body .tag,
+html body .thought-meta .tag,
+html body .profile-topic,
+html body .profile-level-chip,
+html body .live-pill {
+  color: var(--space-cyan) !important;
+  background: #14283a !important;
+  border-color: #29455a !important;
+  border-radius: 999px !important;
+}
+
+html body input,
+html body textarea,
+html body select,
+html body .discovery-search input,
+html body .room-compose input {
+  color: var(--space-text) !important;
+  background: #090e1c !important;
+  border-color: var(--space-line) !important;
+  border-radius: 12px !important;
+}
+
+html body input::placeholder,
+html body textarea::placeholder {
+  color: #7785a3 !important;
+}
+
+html body .thought-footer,
+html body .daily-card-bottom,
+html body .village-board,
+html body .room-house,
+html body .room-interior,
+html body .room-compose {
+  border-color: var(--space-line) !important;
+}
+
+html body .world-roads path,
+html body .village-roads path,
+html body .radar-grid polygon,
+html body .radar-grid line {
+  stroke: #6678a055 !important;
+}
+
+html body .world-person .node-name,
+html body .map-focus > p,
+html body .thought-footer small,
+html body .village-summary small,
+html body .friend-thought-card p,
+html body .public-thought > p,
+html body .room-house-copy small,
+html body .growth-note p {
+  color: var(--space-muted) !important;
+}
+
+html body .welcome-row > div > p,
+html body .world-note,
+html body .world-chip small,
+html body .world-heading > div > p,
+html body .daily-highlights > p,
+html body .agora-explain,
+html body .discovery-intro > p,
+html body .village-summary small,
+html body .room-house-copy p,
+html body .room-house-copy small,
+html body .profile-world-info > p,
+html body .growth-note p,
+html body .map-legend,
+html body .world-caption {
+  display: none !important;
+}
+
+html body.login-page .login-card,
+html body.note-gate .memo-paper,
+html body.login-page .recovery-panel {
+  transform: none !important;
+  animation: none !important;
+  backdrop-filter: blur(20px);
+}
+
+html body.login-page .login-brand,
+html body.login-page .login-intro h1,
+html body.login-page .login-card label,
+html body.note-gate .memo-paper h1,
+html body.note-gate .memo-paper h1 em,
+html body.note-gate .memo-kicker,
+html body.note-gate .topic-title {
+  color: var(--space-text) !important;
+}
+
+html body.login-page .login-brand:before,
+html body.note-gate .brand-dot {
+  color: var(--space-cyan) !important;
+  background: #18203a !important;
+  border-color: var(--space-line) !important;
+  box-shadow: 0 0 24px #9f89ff2e !important;
+}
+
+html body.note-gate .memo-rule,
+html body.note-gate .memo-paper:before {
+  background: var(--space-line) !important;
+}
+
+html body.note-gate .memo-help,
+html body.note-gate .memo-foot,
+html body.note-gate .gate-step,
+html body.note-gate .gate-footer {
+  display: none !important;
+}
+
+html body :focus-visible {
+  outline: 2px solid var(--space-cyan) !important;
+  outline-offset: 3px !important;
+}
+
+html body ::selection {
+  color: #080b16;
+  background: var(--space-cyan);
+}
+
+@media (max-width: 780px) {
+  html body .sidebar {
+    background: #080c19f7 !important;
+  }
+}
+
+html body:is(.theme-model1, .theme-model2) .sidebar,
+html body:is(.theme-model1, .theme-model2) .topbar,
+html body:is(.theme-model1, .theme-model2) .mobile-nav {
+  color: var(--space-text) !important;
+  background: #080c19ed !important;
+  border-color: var(--space-line) !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .daily-card,
+html body:is(.theme-model1, .theme-model2) .daily-prompt-card,
+html body:is(.theme-model1, .theme-model2) .thought-card,
+html body:is(.theme-model1, .theme-model2) .friend-thought-card,
+html body:is(.theme-model1, .theme-model2) .public-thought,
+html body:is(.theme-model1, .theme-model2) .village-summary,
+html body:is(.theme-model1, .theme-model2) .friend-village-bottom,
+html body:is(.theme-model1, .theme-model2) .village-board,
+html body:is(.theme-model1, .theme-model2) .room-house,
+html body:is(.theme-model1, .theme-model2) .profile-world-card,
+html body:is(.theme-model1, .theme-model2) .profile-stats-grid > div,
+html body:is(.theme-model1, .theme-model2) .upload-card,
+html body:is(.theme-model1, .theme-model2) .admin-feature-card,
+html body:is(.theme-model1, .theme-model2) .admin-tool-card,
+html body:is(.theme-model1, .theme-model2) .friend-requests-card,
+html body:is(.theme-model1, .theme-model2) .highlight-card,
+html body:is(.theme-model1, .theme-model2) .thought-footer,
+html body:is(.theme-model1, .theme-model2) .growth-note,
+html body:is(.theme-model1, .theme-model2) .map-focus,
+html body:is(.theme-model1, .theme-model2) .modal {
+  color: var(--space-text) !important;
+  background: linear-gradient(145deg, #121a2ef2, #0b1020f5) !important;
+  border: 1px solid var(--space-line) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 18px 54px #0007, 0 1px 0 #ffffff0a inset !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .social-world,
+html body:is(.theme-model1, .theme-model2) .friend-village-map,
+html body:is(.theme-model1, .theme-model2) .room-scene,
+html body:is(.theme-model1, .theme-model2) .profile-cover {
+  color: var(--space-text) !important;
+  background-color: #080d1b !important;
+  background-image:
+    radial-gradient(#8a9bc51c .7px, transparent .7px),
+    radial-gradient(ellipse at 50% 50%, #27204a4d, transparent 72%) !important;
+  border-color: var(--space-line) !important;
+  border-radius: 22px !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .world-note,
+html body:is(.theme-model1, .theme-model2) .world-chip,
+html body:is(.theme-model1, .theme-model2) .island,
+html body:is(.theme-model1, .theme-model2) .village-landmark,
+html body:is(.theme-model1, .theme-model2) .house-title,
+html body:is(.theme-model1, .theme-model2) .house-thought,
+html body:is(.theme-model1, .theme-model2) .map-zoom,
+html body:is(.theme-model1, .theme-model2) .focus-reset,
+html body:is(.theme-model1, .theme-model2) .agora-tabs,
+html body:is(.theme-model1, .theme-model2) .discovery-search,
+html body:is(.theme-model1, .theme-model2) .admin-security-note {
+  color: var(--space-text) !important;
+  background-color: #11182bef !important;
+  border-color: var(--space-line) !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .daily-card-bottom {
+  color: var(--space-muted) !important;
+  background: #0d1323 !important;
+  border-color: var(--space-line) !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .primary-button,
+html body:is(.theme-model1, .theme-model2) .modal-submit,
+html body:is(.theme-model1, .theme-model2) .profile-primary,
+html body:is(.theme-model1, .theme-model2) .room-compose button,
+html body:is(.theme-model1, .theme-model2) .save-note,
+html body:is(.theme-model1, .theme-model2) #adminQuickEdit,
+html body:is(.theme-model1, .theme-model2) .admin-quick-edit {
+  color: #080b16 !important;
+  background: linear-gradient(110deg, var(--space-violet), var(--space-cyan)) !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 6px 22px #8f7aff35 !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .quiet-button,
+html body:is(.theme-model1, .theme-model2) .soft-outline,
+html body:is(.theme-model1, .theme-model2) .icon-button,
+html body:is(.theme-model1, .theme-model2) .admin-toggle,
+html body:is(.theme-model1, .theme-model2) .agora-tab,
+html body:is(.theme-model1, .theme-model2) .nav-item {
+  color: var(--space-muted) !important;
+  background-color: #11172a !important;
+  border-color: var(--space-line) !important;
+  border-radius: 999px !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .nav-item.active,
+html body:is(.theme-model1, .theme-model2) .agora-tab.active {
+  color: var(--space-text) !important;
+  background: #252144 !important;
+  box-shadow: 0 0 22px #9f89ff1c !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .tag,
+html body:is(.theme-model1, .theme-model2) .thought-meta .tag,
+html body:is(.theme-model1, .theme-model2) .profile-topic,
+html body:is(.theme-model1, .theme-model2) .profile-level-chip,
+html body:is(.theme-model1, .theme-model2) .live-pill {
+  color: var(--space-cyan) !important;
+  background: #14283a !important;
+  border-color: #29455a !important;
+  border-radius: 999px !important;
+}
+
+html body:is(.theme-model1, .theme-model2) input,
+html body:is(.theme-model1, .theme-model2) textarea,
+html body:is(.theme-model1, .theme-model2) select,
+html body:is(.theme-model1, .theme-model2) .discovery-search input,
+html body:is(.theme-model1, .theme-model2) .room-compose input {
+  color: var(--space-text) !important;
+  background: #090e1c !important;
+  border-color: var(--space-line) !important;
+  border-radius: 12px !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .welcome-row > div > p,
+html body:is(.theme-model1, .theme-model2) .world-note,
+html body:is(.theme-model1, .theme-model2) .world-chip small,
+html body:is(.theme-model1, .theme-model2) .world-heading > div > p,
+html body:is(.theme-model1, .theme-model2) .daily-highlights > p,
+html body:is(.theme-model1, .theme-model2) .agora-explain,
+html body:is(.theme-model1, .theme-model2) .discovery-intro > p,
+html body:is(.theme-model1, .theme-model2) .village-summary small,
+html body:is(.theme-model1, .theme-model2) .room-house-copy p,
+html body:is(.theme-model1, .theme-model2) .room-house-copy small,
+html body:is(.theme-model1, .theme-model2) .profile-world-info > p,
+html body:is(.theme-model1, .theme-model2) .growth-note p,
+html body:is(.theme-model1, .theme-model2) .map-legend,
+html body:is(.theme-model1, .theme-model2) .world-caption {
+  display: none !important;
+}
+
+html body.login-page .login-card,
+html body.login-page .recovery-panel,
+html body.note-gate .memo-paper {
+  color: var(--space-text) !important;
+  background: linear-gradient(145deg, #121a2ef5, #0b1020f7) !important;
+  border: 1px solid var(--space-line) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 80px #000a, 0 0 50px #8c75ff14 !important;
+}
+
+html body.login-page .login-brand,
+html body.login-page .login-intro h1,
+html body.login-page .login-card label,
+html body.login-page .form-toggle,
+html body.login-page .back-home,
+html body.note-gate .memo-paper h1,
+html body.note-gate .memo-paper h1 em,
+html body.note-gate .memo-kicker,
+html body.note-gate .topic-title {
+  color: var(--space-text) !important;
+}
+
+html body.login-page .login-card input,
+html body.note-gate .memo-paper textarea {
+  color: var(--space-text) !important;
+  background: #090e1c !important;
+  border-color: var(--space-line) !important;
+}
+
+html body.login-page .login-submit,
+html body.note-gate .save-note {
+  color: #080b16 !important;
+  background: linear-gradient(110deg, var(--space-violet), var(--space-cyan)) !important;
+  box-shadow: 0 6px 22px #8f7aff35 !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .reference-hero,
+html body:is(.theme-model1, .theme-model2) .reference-hero .social-world.world-stage {
+  color: var(--space-text) !important;
+  background: radial-gradient(ellipse at 50% 45%, #11182a 0%, #080c18 52%, #050712 100%) !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .hero-copy span,
+html body:is(.theme-model1, .theme-model2) .hero-scroll span {
+  display: none !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .hero-copy strong {
+  color: var(--space-text) !important;
+}
+
+html body.login-page,
+html body.note-gate {
+  color: #fff !important;
+  background-color: #000 !important;
+  background-image: none !important;
+}
+
+html body.login-page .login-card,
+html body.login-page .recovery-panel,
+html body.note-gate .memo-paper {
+  color: #000 !important;
+  background: #fff !important;
+  border: 1px solid #fff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 24px 80px #000 !important;
+}
+
+html body.login-page .login-brand,
+html body.login-page .login-intro h1,
+html body.login-page .login-intro small,
+html body.login-page .login-card label,
+html body.login-page .login-card label small,
+html body.login-page .form-toggle,
+html body.login-page .back-home,
+html body.login-page .recovery-panel h2,
+html body.login-page .recovery-panel p:not([role="alert"]),
+html body.note-gate .memo-top,
+html body.note-gate .memo-paper h1,
+html body.note-gate .memo-paper h1 em,
+html body.note-gate .memo-kicker,
+html body.note-gate .memo-help,
+html body.note-gate .safe-note,
+html body.note-gate .topic-title,
+html body.note-gate .memo-meta,
+html body.note-gate .memo-meta b,
+html body.note-gate .note-error,
+html body.note-gate .memo-foot {
+  color: #000 !important;
+}
+
+html body.note-gate .gate-footer,
+html body.note-gate .gate-footer a {
+  color: #fff !important;
+}
+
+html body.login-page .login-note:empty {
+  display: none !important;
+}
+
+html body.login-page .login-note:not(:empty) {
+  display: block !important;
+  color: #000 !important;
+  background: #fff !important;
+  border: 1px solid #000 !important;
+}
+
+html body.login-page .login-brand:before,
+html body.note-gate .brand-dot {
+  color: #000 !important;
+  background: #fff !important;
+  border: 1px solid #000 !important;
+  box-shadow: none !important;
+}
+
+html body.login-page .login-card input,
+html body.note-gate .memo-paper textarea {
+  color: #000 !important;
+  background: #fff !important;
+  border-color: #000 !important;
+  border-radius: 4px !important;
+}
+
+html body.login-page .login-card input[type="checkbox"] {
+  accent-color: #000 !important;
+}
+
+html body.login-page .login-card input::placeholder,
+html body.note-gate .memo-paper textarea::placeholder {
+  color: #000 !important;
+  opacity: 1 !important;
+}
+
+html body.login-page .login-card input:focus,
+html body.note-gate .memo-paper textarea:focus {
+  border-color: #000 !important;
+}
+
+html body.login-page .login-submit,
+html body.note-gate .save-note {
+  color: #fff !important;
+  background: #000 !important;
+  border: 1px solid #000 !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+html body.login-page .login-submit:hover,
+html body.note-gate .save-note:hover {
+  color: #fff !important;
+  background: #000 !important;
+}
+
+html body.login-page .login-submit:disabled,
+html body.note-gate .save-note:disabled {
+  opacity: 1 !important;
+}
+
+html body.login-page .form-toggle,
+html body.login-page .back-home {
+  color: #000 !important;
+  background: #fff !important;
+  border: 1px solid #000 !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+html body.login-page .form-toggle,
+html body.login-page .back-home,
+html body.note-gate .save-note,
+html body.note-gate .memo-paper .topic-chip {
+  transition: none !important;
+}
+
+html body.login-page .form-toggle:hover,
+html body.login-page .back-home:hover {
+  color: #fff !important;
+  background: #000 !important;
+}
+
+html body.login-page #loginError:not(:empty) {
+  color: #000 !important;
+  background: #fff !important;
+  border: 1px solid #000 !important;
+}
+
+html body.login-page .recovery-eyebrow,
+html body.login-page .recovery-close {
+  color: #000 !important;
+  background: #fff !important;
+  border-color: #000 !important;
+}
+
+html body.note-gate .memo-paper .topic-chip,
+html body.note-gate .memo-paper .prompt-slip {
+  color: #000 !important;
+  background: #fff !important;
+  border: 1px solid #000 !important;
+}
+
+html body.note-gate .memo-paper .topic-chip.selected {
+  color: #fff !important;
+  background: #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+
+html body.note-gate .memo-rule {
+  background: #000 !important;
+}
+
+html body.note-gate .memo-paper::before {
+  background: #000 !important;
+}
+
+html body.note-gate .memo-paper .prompt-slip b {
+  color: #000 !important;
+}
+
+html body.login-page .login-intro p,
+html body.login-page .login-note,
+html body.note-gate .memo-top,
+html body.note-gate .memo-kicker,
+html body.note-gate .memo-help,
+html body.note-gate .memo-foot,
+html body.note-gate .gate-step,
+html body.note-gate .topic-title small {
+  display: none !important;
+}
+
+html body.note-gate .memo-meta span:first-child,
+html body.note-gate .gate-footer > span {
+  display: none !important;
+}
+
+html body.note-gate .gate-footer {
+  justify-content: flex-end;
+}
+
+html body:is(.theme-model1, .theme-model2) .world-stage > .particle-journey-canvas {
+  opacity: 0.2 !important;
+}
+
+.thought-lights-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.thought-lights-accessible {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.thought-light-tooltip {
+  position: absolute;
+  z-index: 12;
+  display: grid;
+  gap: 5px;
+  max-width: min(340px, calc(100% - 24px));
+  padding: 11px 14px;
+  border: 1px solid #a997ff88;
+  border-radius: 12px;
+  color: #f3f5ff;
+  background: #080b16ed;
+  box-shadow: 0 8px 30px #0009, 0 0 24px #a997ff2e;
+  pointer-events: none;
+  backdrop-filter: blur(14px);
+}
+
+.thought-light-tooltip[hidden] {
+  display: none;
+}
+
+.thought-light-tooltip small {
+  color: var(--space-cyan);
+  font-size: 10px;
+}
+
+.thought-light-tooltip span {
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+html body:is(.theme-model1, .theme-model2) .reference-hero .social-world.world-stage {
+  background-color: #050712 !important;
+  background-image:
+    radial-gradient(1px 1px at 12% 19%, #dce5ffb8 99%, transparent),
+    radial-gradient(1px 1px at 78% 12%, #dce5ff9c 99%, transparent),
+    radial-gradient(1.5px 1.5px at 89% 72%, #a898ffad 99%, transparent),
+    radial-gradient(1px 1px at 31% 83%, #dce5ff8a 99%, transparent),
+    radial-gradient(1px 1px at 58% 42%, #7ce5f477 99%, transparent),
+    radial-gradient(ellipse at 50% 50%, #11182a 0%, #080c18 52%, #050712 100%) !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > #worldNodes,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .world-roads,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .world-islands,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .world-caption,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .world-note,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .world-chip,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .map-focus,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .map-zoom,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .focus-reset,
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage .world-top-label small {
+  display: none !important;
+}
+
+html body:is(.theme-model1, .theme-model2) .reference-hero .world-stage > .world-top-label {
+  color: #edf1ff !important;
+  background: #080b16a6 !important;
+  border-color: #29334c !important;
+}
+
+.village-traveler {
+  position: absolute;
+  z-index: 20;
+  display: block;
+  width: 42px;
+  height: 42px;
+  pointer-events: none;
+  filter: drop-shadow(0 0 12px #a997ffb0);
+}
+
+.village-traveler .neuron {
+  width: 100%;
+  height: 100%;
+  animation: village-neuron-walk 240ms ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+.village-traveler .neuron-leg {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+}
+
+.village-traveler .neuron-leg-left {
+  animation: village-leg-step 240ms ease-in-out infinite alternate;
+}
+
+.village-traveler .neuron-leg-right {
+  animation: village-leg-step 240ms ease-in-out infinite alternate-reverse;
+}
+
+.village-traveler .neuron-arm {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+}
+
+.village-traveler .neuron > g > .neuron-arm:nth-of-type(3) {
+  animation: village-arm-swing 240ms ease-in-out infinite alternate-reverse;
+}
+
+.village-traveler .neuron > g > .neuron-arm:nth-of-type(4) {
+  animation: village-arm-swing 240ms ease-in-out infinite alternate;
+}
+
+.friend-house[aria-busy="true"] {
+  pointer-events: none;
+}
+
+.friend-house .house-person .neuron-compact {
+  width: 26px !important;
+  height: 26px !important;
+  opacity: 0.76;
+}
+
+@keyframes village-neuron-walk {
+  from { transform: translateY(1px) rotate(-7deg); }
+  to { transform: translateY(-2px) rotate(7deg); }
+}
+
+@keyframes village-leg-step {
+  from { transform: rotate(-24deg); }
+  to { transform: rotate(22deg); }
+}
+
+@keyframes village-arm-swing {
+  from { transform: rotate(-9deg); }
+  to { transform: rotate(9deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .village-traveler .neuron,
+  .village-traveler .neuron-leg,
+  .village-traveler .neuron-arm {
+    animation: none;
+  }
+}
+
+.topbar {
+  display: none !important;
+}
+
+html body.theme-model2 .friend-village-map.wide {
+  height: min(82svh, 900px) !important;
+  min-height: 640px !important;
+  transition: height 420ms ease, border-color 240ms ease;
+}
+
+html body.theme-model2 .friend-village-map.is-discovering {
+  border-color: #b7c2d7 !important;
+  cursor: grab;
+  touch-action: none;
+}
+
+html body.theme-model2 .friend-village-map.is-discovering.is-panning {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.village-map-plane {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(var(--map-pan-x, 0px), var(--map-pan-y, 0px), 0);
+  transform-origin: center;
+  transition: transform 160ms ease-out;
+  will-change: transform;
+}
+
+.friend-village-map.is-discovering .village-map-plane {
+  transform: translate3d(var(--map-pan-x, 0px), var(--map-pan-y, 0px), 0) scale(1.16);
+}
+
+.friend-village-map.is-panning .village-map-plane {
+  transition: none;
+}
+
+html body.theme-model2 .friend-village-map.is-discovering .recommended-house {
+  filter: drop-shadow(0 0 12px #dce5ff75);
+}
+
+@media (max-width: 780px) {
+  html body.theme-model2 .friend-village-map.wide {
+    height: min(82svh, 820px) !important;
+    min-height: 580px !important;
+  }
+}
+
+#view-village .village-idea-switch {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  margin: -7px 0 14px;
+  color: var(--space-muted);
+  font-size: 11px;
+}
+
+#view-village .village-idea-switch button {
+  padding: 7px 11px;
+  border: 1px solid #ffffff20;
+  border-radius: 999px;
+  color: #b7c0d0;
+  background: #10131bd9;
+  cursor: pointer;
+}
+
+#view-village .village-idea-switch button.active {
+  border-color: #b9c9f3a8;
+  color: #f5f7ff;
+  background: linear-gradient(145deg, #303a50, #141a27);
+  box-shadow: 0 0 18px #98b3ff25, inset 0 1px #ffffff20;
+}
+
+#view-village.is-idea-2 .friend-village-map {
+  isolation: isolate;
+  perspective: 1300px;
+  height: min(78svh, 780px) !important;
+  min-height: 560px !important;
+  border: 1px solid #9cadce45 !important;
+  border-radius: 30px !important;
+  background:
+    radial-gradient(ellipse at 20% 18%, #6179bd20, transparent 34%),
+    radial-gradient(ellipse at 78% 72%, #9677c31a, transparent 38%),
+    radial-gradient(#d9e5ff36 0.7px, transparent 0.8px),
+    #070a12 !important;
+  background-size: auto, auto, 31px 31px, auto !important;
+  box-shadow: inset 0 0 90px #02040bc9, 0 26px 70px #0009 !important;
+}
+
+#view-village.is-idea-2 .friend-village-map::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  z-index: 0;
+  left: 7%;
+  top: 8%;
+  width: 86%;
+  height: 82%;
+  border: 1px solid #b4c9ef33;
+  border-radius: 49% 51% 44% 56% / 46% 43% 57% 54%;
+  background:
+    radial-gradient(ellipse at 50% 39%, #38435a 0%, #273147 42%, transparent 68%),
+    linear-gradient(155deg, #263248 0%, #1b2537 52%, #111827 53%, #0c111c 100%);
+  box-shadow:
+    0 22px 0 #101725,
+    0 42px 48px #000b,
+    inset 0 2px 0 #e4edff20,
+    inset 0 -18px 32px #050811a8;
+  transform: perspective(1050px) rotateX(56deg) rotateZ(-7deg) translateZ(-48px);
+  pointer-events: none;
+}
+
+#view-village.is-idea-2 .friend-village-map::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 52%, transparent 38%, #03050b88 100%);
+  pointer-events: none;
+}
+
+#view-village.is-idea-2 .village-map-plane {
+  z-index: 1;
+  transform-style: preserve-3d;
+  transform: translate3d(var(--map-pan-x, 0px), var(--map-pan-y, 0px), 0) perspective(1300px) rotateX(47deg) rotateZ(-7deg) scale(1.08);
+}
+
+#view-village.is-idea-2 .friend-village-map.is-discovering .village-map-plane {
+  transform: translate3d(var(--map-pan-x, 0px), var(--map-pan-y, 0px), 0) perspective(1300px) rotateX(47deg) rotateZ(-7deg) scale(1.17);
+}
+
+#view-village.is-idea-2 .village-roads {
+  filter: drop-shadow(0 0 8px #a9c5ff75);
+  transform: translateZ(7px);
+}
+
+#view-village.is-idea-2 .village-roads path {
+  stroke: #b6caff !important;
+  stroke-width: 4 !important;
+  stroke-dasharray: 13 18 !important;
+  opacity: 0.42 !important;
+}
+
+#view-village.is-idea-2 .village-landmark {
+  width: 108px !important;
+  height: 82px !important;
+  border: 1px solid #dce7ff55 !important;
+  border-radius: 50% !important;
+  color: #eff3ff !important;
+  background: radial-gradient(circle at 35% 25%, #465578, #172033 72%) !important;
+  box-shadow: 0 18px 26px #000a, inset 0 1px #fff3, 0 0 28px #9fb6ff35 !important;
+  transform: translate(-50%, -50%) rotateZ(7deg) rotateX(-47deg) translateZ(50px) !important;
+}
+
+#view-village.is-idea-2 .village-landmark b,
+#view-village.is-idea-2 .village-landmark small {
+  color: #eff3ff !important;
+}
+
+#view-village.is-idea-2 .friend-house {
+  width: 150px !important;
+  transform: translate(-50%, -50%) rotateZ(7deg) rotateX(-47deg) translateZ(42px) !important;
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 16px 14px #000b) drop-shadow(0 0 12px #a8c1ff25);
+}
+
+#view-village.is-idea-2 .friend-house:hover,
+#view-village.is-idea-2 .friend-house:focus-visible {
+  transform: translate(-50%, -50%) rotateZ(7deg) rotateX(-47deg) translateZ(62px) scale(1.08) !important;
+  filter: drop-shadow(0 22px 18px #000d) drop-shadow(0 0 18px #c5d5ff7a) !important;
+}
+
+#view-village.is-idea-2 .house-art {
+  width: 68px !important;
+  height: 62px !important;
+  overflow: visible;
+  transform: translateZ(22px);
+  filter: drop-shadow(0 10px 0 #101725) drop-shadow(0 19px 14px #000b);
+}
+
+#view-village.is-idea-2 .house-art::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 7px;
+  right: 7px;
+  bottom: 1px;
+  height: 18px;
+  border: 1px solid #c5d5ff32;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #9fbaff30, #26334b00 70%);
+  transform: rotateX(67deg) translateZ(-12px);
+}
+
+#view-village.is-idea-2 .house-art > svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 0 7px #cbd9ff35);
+}
+
+#view-village.is-idea-2 .friend-house .house-person {
+  transform: translateX(-50%) translateZ(36px) !important;
+}
+
+#view-village.is-idea-2 .friend-house .house-title {
+  border: 1px solid #d8e2ff2c !important;
+  border-radius: 7px !important;
+  color: #e7edff !important;
+  background: #0c111ddf !important;
+  box-shadow: 0 8px 16px #0008, inset 0 1px #fff2 !important;
+  transform: translateZ(30px);
+}
+
+#view-village.is-idea-2 .friend-house .house-thought {
+  border: 1px solid #d8e2ff24 !important;
+  color: #e7edff !important;
+  background: #0a0e18ed !important;
+  opacity: 0;
+  transition: opacity 180ms ease;
+  transform: translateZ(35px);
+}
+
+#view-village.is-idea-2 .friend-house:hover .house-thought,
+#view-village.is-idea-2 .friend-house:focus-visible .house-thought {
+  opacity: 1;
+}
+
+#view-village.is-idea-2 .friend-house.recommended-house .house-art {
+  filter: drop-shadow(0 10px 0 #101725) drop-shadow(0 0 18px #a6c1ff70);
+}
+
+#view-village.is-idea-2 .village-edge-note {
+  z-index: 5;
+  color: #c4cce1 !important;
+  border: 1px solid #bdcaff26;
+  border-radius: 999px;
+  background: #080c16d9;
+  backdrop-filter: blur(12px);
+}
+
+@media (max-width: 780px) {
+  #view-village .village-idea-switch {
+    justify-content: center;
+  }
+
+  #view-village.is-idea-2 .friend-village-map {
+    height: min(78svh, 720px) !important;
+    min-height: 500px !important;
+  }
+
+  #view-village.is-idea-2 .village-map-plane {
+    transform: translate3d(var(--map-pan-x, 0px), var(--map-pan-y, 0px), 0) perspective(1200px) rotateX(40deg) rotateZ(-5deg) scale(1.03);
+  }
+
+  #view-village.is-idea-2 .friend-village-map.is-discovering .village-map-plane {
+    transform: translate3d(var(--map-pan-x, 0px), var(--map-pan-y, 0px), 0) perspective(1200px) rotateX(40deg) rotateZ(-5deg) scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #view-village.is-idea-2 .friend-house,
+  #view-village.is-idea-2 .village-map-plane {
+    transition: none !important;
+  }
+}
+
+#view-village .village-landmark {
+  display: none !important;
+}
+
+#view-village.is-idea-2.is-3d-game .friend-village-map {
+  position: relative;
+  perspective: none !important;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 20%, #475c7738, transparent 42%),
+    radial-gradient(#d9e5ff36 0.7px, transparent 0.8px),
+    #070a12 !important;
+  background-size: auto, 31px 31px, auto !important;
+  touch-action: none;
+}
+
+#view-village.is-idea-2.is-3d-game .friend-village-map::before,
+#view-village.is-idea-2.is-3d-game .friend-village-map::after,
+#view-village.is-idea-2.is-3d-game .village-map-plane {
+  display: none !important;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-scene {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-canvas.is-pointing {
+  cursor: pointer;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-canvas:focus-visible {
+  outline: 2px solid #a9c7ff;
+  outline-offset: -4px;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-labels {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-label {
+  position: absolute;
+  max-width: 150px;
+  overflow: hidden;
+  padding: 5px 9px;
+  transform: translate(-50%, -50%);
+  border: 1px solid #d8e2ff3a;
+  border-radius: 999px;
+  color: #eef2ff;
+  background: #0c111ddf;
+  box-shadow: 0 5px 16px #0009;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-label:hover,
+#view-village.is-idea-2.is-3d-game .village-3d-label:focus-visible {
+  border-color: #b9d7ff;
+  background: #243650;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-hint {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 17px;
+  transform: translateX(-50%);
+  padding: 7px 12px;
+  border: 1px solid #d8e2ff2c;
+  border-radius: 999px;
+  color: #cbd6ed;
+  background: #080d1bd9;
+  font-size: 10px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-player-hud {
+  position: absolute;
+  z-index: 4;
+  bottom: 56px;
+  left: 50%;
+  display: grid;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  transform: translateX(-50%);
+  border: 1px solid #d8e2ff4a;
+  border-radius: 50%;
+  background: #080d1bd9;
+  box-shadow: 0 5px 18px #0008;
+  pointer-events: none;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-player-hud svg {
+  width: 38px;
+  height: 38px;
+  overflow: visible;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] svg {
+  animation: village-player-bob 220ms ease-in-out infinite alternate;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] .walk-leg-left,
+#view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] .walk-leg-right {
+  transform-box: fill-box;
+  transform-origin: center top;
+  animation: village-player-walk 220ms ease-in-out infinite alternate;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] .walk-leg-right {
+  animation-delay: 110ms;
+}
+
+@keyframes village-player-bob {
+  to { transform: translateY(-2px); }
+}
+
+@keyframes village-player-walk {
+  to { transform: rotate(22deg); }
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-ready .village-3d-hint {
+  display: none;
+}
+
+#view-village.is-idea-2.is-3d-game .village-3d-error {
+  display: grid;
+  place-items: center;
+  background: #070a12;
+}
+
+@media (max-width: 780px) {
+  #view-village.is-idea-2.is-3d-game .village-3d-label {
+    max-width: 112px;
+    padding: 4px 7px;
+    font-size: 9px;
+  }
+
+  #view-village.is-idea-2.is-3d-game .village-3d-hint {
+    max-width: calc(100% - 24px);
+    overflow: hidden;
+    font-size: 9px;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] svg,
+  #view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] .walk-leg-left,
+  #view-village.is-idea-2.is-3d-game .village-3d-player-hud[data-walking="true"] .walk-leg-right {
+    animation: none;
+  }
+}
+
+html.has-village-3d {
+  filter: grayscale(1) !important;
+}
