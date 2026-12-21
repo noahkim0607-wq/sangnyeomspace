@@ -261,7 +261,7 @@
     const targetPitch = Math.cos(t * 0.1) * 0.025;
     yaw += (targetYaw - yaw) * 0.035;
     pitch += (targetPitch - pitch) * 0.035;
-    const scale = Math.min(width * 0.82, height * 0.94) * (1 + Math.sin(t * 0.36) * 0.025);
+    const scale = Math.min(width * 0.72, height * 0.8) * (1 + Math.sin(t * 0.36) * 0.025);
     const project = point => {
       const x = point.x * Math.cos(yaw) - point.z * Math.sin(yaw);
       const rotatedZ = point.x * Math.sin(yaw) + point.z * Math.cos(yaw);

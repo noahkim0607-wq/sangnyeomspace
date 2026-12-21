@@ -12,7 +12,10 @@
     scrollButton.setAttribute('aria-label','오늘의 한 줄로 이동');
     scrollButton.addEventListener('click',()=>document.querySelector('#view-today>.welcome-row')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));
   }
-  const observer=new IntersectionObserver(([entry])=>document.body.classList.toggle('reference-hero-open',entry.isIntersecting),{threshold:.55});
+  const observer=new IntersectionObserver(([entry])=>{
+    const fillsViewport=entry.intersectionRect.height>=window.innerHeight*.92;
+    document.body.classList.toggle('reference-hero-open',entry.isIntersecting&&fillsViewport);
+  },{threshold:[0,.55,.92,1]});
   observer.observe(hero);
   const date=document.querySelector('#heroTodayDate');if(date)date.textContent=new Intl.DateTimeFormat('ko-KR',{month:'long',day:'numeric',weekday:'short'}).format(new Date());
 })();

@@ -177,3 +177,24 @@ body,.app-shell,.reference-hero,.reference-hero .social-world.world-stage{backgr
 .modal-backdrop{background:#000b!important;backdrop-filter:blur(22px)!important}
 .world-stage .map-zoom{border-radius:50%!important;background:#ffffff13!important;box-shadow:0 0 26px #ffffff12!important}
 @media(max-width:780px){.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene,.friend-village-map{border-radius:22px!important}}
+
+/* Keep the opening scene spacious without letting it crowd the rest of the page. */
+html body .main>.view{width:100%!important;max-width:1120px!important;margin-inline:auto!important}
+html body #view-today .reference-hero{height:min(76svh,720px)!important;min-height:460px!important}
+html body:is(.theme-model1,.theme-model2) #view-today .hero-copy{top:auto!important;bottom:46px!important;left:clamp(24px,5vw,72px)!important;right:clamp(24px,5vw,72px)!important;transform:none!important;align-items:flex-end!important;justify-content:space-between!important;gap:20px!important}
+html body:is(.theme-model1,.theme-model2) #view-today .hero-copy strong{font-size:clamp(25px,3vw,40px)!important}
+html body:is(.theme-model1,.theme-model2) #view-today .hero-copy span{display:block!important;max-width:45%;font-size:clamp(13px,1.4vw,18px)!important;text-align:right}
+html body #view-today>.welcome-row{margin-top:clamp(28px,4vw,44px)!important;gap:24px}
+html body #view-today .daily-card-main{grid-template-columns:minmax(64px,78px) minmax(0,1fr) minmax(72px,88px)!important;gap:clamp(14px,2vw,24px)!important}
+@media(max-width:780px){
+ html body #view-today .reference-hero{height:min(66svh,600px)!important;min-height:390px!important}
+ html body:is(.theme-model1,.theme-model2) #view-today .hero-copy{left:20px!important;right:20px!important;bottom:42px!important;align-items:flex-start!important;flex-direction:column!important;gap:5px!important}
+ html body:is(.theme-model1,.theme-model2) #view-today .hero-copy span{max-width:100%;text-align:left}
+ html body #view-today>.welcome-row{margin-top:26px!important;align-items:flex-start}
+ html body #view-today .daily-card-main{grid-template-columns:56px minmax(0,1fr)!important;gap:12px!important}
+ html body #view-today .growth{grid-column:2;justify-self:start}
+}
+@media(max-width:460px){
+ html body #view-today .reference-hero{height:62svh!important;min-height:360px!important}
+ html body #view-today .daily-card-main{grid-template-columns:48px minmax(0,1fr)!important}
+}
