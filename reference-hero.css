@@ -195,6 +195,7 @@ html body #view-today .daily-card-main{grid-template-columns:minmax(64px,78px) m
  html body #view-today .growth{grid-column:2;justify-self:start}
 }
 @media(max-width:460px){
- html body #view-today .reference-hero{height:62svh!important;min-height:360px!important}
+ html body #view-today .reference-hero{height:100svh!important;min-height:100svh!important}
+ @media(max-width:780px){html body #view-today>.reference-hero{margin-top:-30px!important}html body.reference-hero-open #view-today>.reference-hero{margin-top:0!important}}
  html body #view-today .daily-card-main{grid-template-columns:48px minmax(0,1fr)!important}
 }

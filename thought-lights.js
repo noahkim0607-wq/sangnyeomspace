@@ -256,12 +256,12 @@
     context.clearRect(0, 0, width, height);
     const t = frame / 60;
     const centerX = width * 0.5 + Math.sin(t * 0.34) * width * 0.012;
-    const centerY = height * 0.49 + Math.sin(t * 0.48) * height * 0.022;
+    const centerY = height * 0.46 + Math.sin(t * 0.48) * height * 0.015;
     const targetYaw = Math.sin(t * 0.12) * 0.075;
     const targetPitch = Math.cos(t * 0.1) * 0.025;
     yaw += (targetYaw - yaw) * 0.035;
     pitch += (targetPitch - pitch) * 0.035;
-    const scale = Math.min(width * 0.72, height * 0.8) * (1 + Math.sin(t * 0.36) * 0.025);
+    const scale = Math.min(width * 0.9, height * 0.82) * (1 + Math.sin(t * 0.36) * 0.025);
     const project = point => {
       const x = point.x * Math.cos(yaw) - point.z * Math.sin(yaw);
       const rotatedZ = point.x * Math.sin(yaw) + point.z * Math.cos(yaw);
