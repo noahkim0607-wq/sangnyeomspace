@@ -222,3 +222,8 @@ html body #view-today .daily-card-main{grid-template-columns:minmax(64px,78px) m
  html body .reference-hero .hero-topline{top:76px!important}
  body.reference-hero-open .mobile-nav{opacity:1!important;visibility:visible!important;pointer-events:auto!important}
 }
+
+html body .app-shell:before,html body .app-shell:after{animation:none!important;filter:none!important}
+html body .sidebar,html body .topbar,html body .mobile-nav,html body .daily-card,html body .daily-prompt-card,html body .thought-card,html body .highlight-card,html body .public-thought,html body .friend-thought-card,html body .profile-world-card,html body .upload-card,html body .admin-feature-card,html body .admin-tool-card,html body .friend-requests-card,html body .village-summary,html body .friend-village-bottom,html body .village-board,html body .room-house,html body .profile-thought-block,html body .profile-stats-grid>div,html body .modal,html body .room-interior,html body .room-scene,html body .friend-village-map,html body .map-focus,html body .modal-backdrop{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html body .world-stage .world-person,html body .world-stage .world-person:before,html body .world-stage .world-person .neuron,html body .world-stage .world-roads,html body .world-stage .world-roads path,html body .world-stage .island{animation:none!important;filter:none!important}
+html body .view:not(#view-today){background-attachment:scroll!important}

@@ -66,8 +66,8 @@
     ...sampleCurve([[0.025, -0.34], [0.045, -0.18], [-0.025, 0.10], [0, 0.29]], 28, 1, 0.18, 0.24)
   ];
   const surfacePoints = [-1, 1].flatMap(side => {
-    const rows = 13;
-    const columns = 30;
+    const rows = 10;
+    const columns = 24;
     return Array.from({ length: rows * columns }, (_, index) => {
       const row = Math.floor(index / columns);
       const column = index % columns;
@@ -87,7 +87,7 @@
     });
   });
   const foldPaths = foldCurves.flatMap(curve => [-1, 1].map(side =>
-    sampleCurve(curve, 48, side, 0.2, 0.2).map((point, index, path) => ({
+    sampleCurve(curve, 36, side, 0.2, 0.2).map((point, index, path) => ({
       ...point,
       z: 0.11 + Math.sin(index / (path.length - 1) * Math.PI) * 0.12
     }))
@@ -176,7 +176,7 @@
 
   function resize() {
     const rect = host.getBoundingClientRect();
-    const dpr = Math.min(devicePixelRatio || 1, 1.15);
+    const dpr = Math.min(devicePixelRatio || 1, 1);
     width = rect.width;
     height = rect.height;
     canvas.width = Math.round(width * dpr);
@@ -255,7 +255,7 @@
       return;
     }
     context.clearRect(0, 0, width, height);
-    const t = frame / 24;
+    const t = frame / 18;
     const centerX = width * 0.5 + Math.sin(t * 0.34) * width * 0.012;
     const centerY = height * 0.46 + Math.sin(t * 0.48) * height * 0.015;
     const targetYaw = Math.sin(t * 0.12) * 0.075;
@@ -350,7 +350,7 @@
       context.strokeStyle = 'rgba(210, 221, 244, 0.13)';
       context.lineWidth = Math.max(0.65, scale * 0.0015);
       context.shadowColor = '#b7c8f2';
-      context.shadowBlur = 3;
+      context.shadowBlur = 1.5;
       context.stroke();
     }
     context.restore();
@@ -382,7 +382,7 @@
     context.save();
     context.globalCompositeOperation = 'screen';
     context.shadowColor = '#a9b8ff';
-    context.shadowBlur = 4;
+    context.shadowBlur = 2;
     for (const item of projectedScaffold) {
       const opacity = item.point.opacity * Math.max(0.45, Math.min(1.1, 0.78 + item.depth * 1.1));
       context.beginPath();
@@ -396,7 +396,7 @@
     context.globalCompositeOperation = 'screen';
     for (const item of projected) {
       const active = item === hovered;
-      const radius = active ? 42 : 25;
+      const radius = active ? 32 : 18;
       const glow = context.createRadialGradient(item.x, item.y, 0, item.x, item.y, radius);
       glow.addColorStop(0, active ? 'rgba(255,255,255,.96)' : 'rgba(231,235,255,.84)');
       glow.addColorStop(0.18, active ? 'rgba(203,193,255,.68)' : 'rgba(169,180,255,.38)');
@@ -410,7 +410,7 @@
       context.arc(item.x, item.y, (active ? 5 : 2.7) * item.perspective, 0, Math.PI * 2);
       context.fillStyle = '#fff';
       context.shadowColor = active ? '#fff' : '#c9bdff';
-      context.shadowBlur = active ? 24 : 14;
+      context.shadowBlur = active ? 16 : 8;
       context.fill();
       context.shadowBlur = 0;
 
@@ -432,7 +432,7 @@
       raf = 0;
       return;
     }
-    if (now - lastFrameAt >= 1000 / 24) {
+    if (now - lastFrameAt >= 1000 / 18) {
       lastFrameAt = now;
       render();
     }
