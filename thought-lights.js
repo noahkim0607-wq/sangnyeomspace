@@ -66,8 +66,8 @@
     ...sampleCurve([[0.025, -0.34], [0.045, -0.18], [-0.025, 0.10], [0, 0.29]], 28, 1, 0.18, 0.24)
   ];
   const surfacePoints = [-1, 1].flatMap(side => {
-    const rows = 10;
-    const columns = 24;
+    const rows = 8;
+    const columns = 20;
     return Array.from({ length: rows * columns }, (_, index) => {
       const row = Math.floor(index / columns);
       const column = index % columns;
@@ -87,7 +87,7 @@
     });
   });
   const foldPaths = foldCurves.flatMap(curve => [-1, 1].map(side =>
-    sampleCurve(curve, 36, side, 0.2, 0.2).map((point, index, path) => ({
+    sampleCurve(curve, 24, side, 0.2, 0.2).map((point, index, path) => ({
       ...point,
       z: 0.11 + Math.sin(index / (path.length - 1) * Math.PI) * 0.12
     }))
@@ -129,6 +129,7 @@
   let pitch = 0;
   let visible = true;
   let raf = 0;
+  let renderTimer = 0;
   let refreshTimer = 0;
   let requestId = 0;
 
@@ -432,19 +433,22 @@
       raf = 0;
       return;
     }
-    if (now - lastFrameAt >= 1000 / 18) {
-      lastFrameAt = now;
-      render();
-    }
-    if (!reducedMotion) raf = requestAnimationFrame(animate);
+    raf = 0;
+    lastFrameAt = now;
+    render();
   }
 
   function requestRender() {
-    if (reducedMotion) {
-      render();
+    if (raf || renderTimer || !visible || document.hidden) return;
+    const delay = Math.max(0, 1000 / 18 - (performance.now() - lastFrameAt));
+    if (delay) {
+      renderTimer = setTimeout(() => {
+        renderTimer = 0;
+        requestRender();
+      }, delay);
       return;
     }
-    if (!raf && visible && !document.hidden) raf = requestAnimationFrame(animate);
+    raf = requestAnimationFrame(animate);
   }
 
   function updatePointer(event) {
@@ -467,6 +471,7 @@
   host.addEventListener('pointerleave', () => {
     if (pointer.pinned) return;
     pointer.active = false;
+    cursorTrail.length = 0;
     tooltip.hidden = true;
     requestRender();
   }, { passive: true });
