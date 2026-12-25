@@ -180,7 +180,11 @@ body,.app-shell,.reference-hero,.reference-hero .social-world.world-stage{backgr
 
 /* Keep the opening scene visible before scrolling while the sidebar remains available. */
 html body .sidebar{padding-top:18px!important}
-html body .sidebar .world-chip{margin:16px 0 20px!important}
+html body .sidebar>.brand{order:0}
+html body .sidebar>.side-label{order:1;margin:14px 0 10px 9px!important}
+html body .sidebar>.side-nav{order:2}
+html body .sidebar>.world-chip{order:3;margin:18px 0 0!important}
+html body .sidebar>.sidebar-bottom{order:4}
 html body .main>.view{width:100%!important;max-width:1120px!important;margin-inline:auto!important}
 html body #view-today.view{padding-top:0!important}
 html body #view-today>.reference-hero{height:100svh!important;min-height:0!important;margin-top:-68px!important}
