@@ -124,6 +124,7 @@
   let width = 0;
   let height = 0;
   let frame = 0;
+  let lastFrameAt = 0;
   let yaw = 0;
   let pitch = 0;
   let visible = true;
@@ -175,7 +176,7 @@
 
   function resize() {
     const rect = host.getBoundingClientRect();
-    const dpr = Math.min(devicePixelRatio || 1, 1.6);
+    const dpr = Math.min(devicePixelRatio || 1, 1.25);
     width = rect.width;
     height = rect.height;
     canvas.width = Math.round(width * dpr);
@@ -254,7 +255,7 @@
       return;
     }
     context.clearRect(0, 0, width, height);
-    const t = frame / 60;
+    const t = frame / 30;
     const centerX = width * 0.5 + Math.sin(t * 0.34) * width * 0.012;
     const centerY = height * 0.46 + Math.sin(t * 0.48) * height * 0.015;
     const targetYaw = Math.sin(t * 0.12) * 0.075;
@@ -426,12 +427,15 @@
     frame++;
   }
 
-  function animate() {
+  function animate(now) {
     if (!visible || document.hidden) {
       raf = 0;
       return;
     }
-    render();
+    if (now - lastFrameAt >= 1000 / 30) {
+      lastFrameAt = now;
+      render();
+    }
     if (!reducedMotion) raf = requestAnimationFrame(animate);
   }
 
