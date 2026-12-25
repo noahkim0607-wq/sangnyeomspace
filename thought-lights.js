@@ -176,7 +176,7 @@
 
   function resize() {
     const rect = host.getBoundingClientRect();
-    const dpr = Math.min(devicePixelRatio || 1, 1.25);
+    const dpr = Math.min(devicePixelRatio || 1, 1.15);
     width = rect.width;
     height = rect.height;
     canvas.width = Math.round(width * dpr);
@@ -255,7 +255,7 @@
       return;
     }
     context.clearRect(0, 0, width, height);
-    const t = frame / 30;
+    const t = frame / 24;
     const centerX = width * 0.5 + Math.sin(t * 0.34) * width * 0.012;
     const centerY = height * 0.46 + Math.sin(t * 0.48) * height * 0.015;
     const targetYaw = Math.sin(t * 0.12) * 0.075;
@@ -432,7 +432,7 @@
       raf = 0;
       return;
     }
-    if (now - lastFrameAt >= 1000 / 30) {
+    if (now - lastFrameAt >= 1000 / 24) {
       lastFrameAt = now;
       render();
     }
