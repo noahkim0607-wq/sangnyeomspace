@@ -29,13 +29,13 @@
 .world-stage .map-focus.node-preview .map-focus-avatar{width:34px;height:34px;border-radius:50%;overflow:hidden}
 .world-stage .map-zoom{position:absolute!important;z-index:9!important;right:clamp(20px,4vw,62px)!important;bottom:25px!important;background:transparent!important;border:0!important;color:#bbb!important;box-shadow:none!important}
 .world-stage .focus-reset{z-index:9!important;background:#111!important;color:#eee!important;border-color:#555!important}
-body.reference-hero-open .sidebar,body.reference-hero-open .topbar,body.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .2s,visibility .2s}
+body.reference-hero-open .topbar,body.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .2s,visibility .2s}
 body.reference-hero-open .main{padding-top:0!important}
 #view-today>.welcome-row{margin-top:45px}
 .daily-card,.daily-prompt-card,.thought-card,.social-world,.friend-village-map,.village-board,.room-house,.public-thought,.profile-world-card,.modal,.village-summary,.friend-village-bottom,.upload-card,.map-focus,.admin-feature-card,.admin-tool-card{box-shadow:none!important}
 .primary-button,.quiet-button,.soft-outline,.small-link,.map-zoom,.focus-reset,.profile-primary,.profile-secondary,.modal-submit,.room-compose button,.village-board-foot button,.public-thought-bottom button,.friend-remove,.admin-toggle,.top-actions button,.icon-button,.mobile-nav button{border-radius:2px!important}
 @media(max-width:780px){.reference-hero{height:100svh;min-height:530px}.hero-topline{top:17px;left:18px;right:18px;font-size:7px}.world-stage>.world-top-label{top:17px!important;left:18px!important}.world-stage .world-top-label small{font-size:7px!important}.hero-copy{left:18px;right:18px;bottom:24px;align-items:flex-start;flex-direction:column;gap:4px}.hero-copy strong{font-size:30px}.hero-copy span{font-size:13px}.hero-scroll{bottom:8px}.world-stage .map-focus.node-preview{bottom:74px!important}.world-stage .map-zoom{right:14px!important;bottom:17px!important}.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important;pointer-events:none!important}#view-today>.welcome-row{margin-top:30px}}
-@media(prefers-reduced-motion:reduce){.reference-hero-open .sidebar,.reference-hero-open .topbar,.reference-hero-open .mobile-nav{transition:none}.world-stage .world-person{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.reference-hero-open .topbar,.reference-hero-open .mobile-nav{transition:none}.world-stage .world-person{transition:none!important}}
 body.reference-hero-open #view-today.view{padding-top:0!important}#view-today>.world-heading{display:none!important}
 
 
@@ -132,7 +132,7 @@ body{background:#252429!important}
 .hero-scroll{bottom:17px!important;opacity:.5!important;font-size:0!important}
 .hero-scroll span{display:none}
 .hero-scroll i{height:20px!important;background:#bbb!important}
-body.reference-hero-open .sidebar,body.reference-hero-open .topbar,body.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important}
+body.reference-hero-open .topbar,body.reference-hero-open .mobile-nav{opacity:0!important;visibility:hidden!important}
 .sidebar,.topbar,.mobile-nav{background:#252429!important;border-color:#ffffff12!important;box-shadow:none!important;backdrop-filter:none!important}
 .main,.view{background:transparent!important}
 .view:not(#view-today){background:#252429!important;background-image:none!important}
@@ -178,16 +178,20 @@ body,.app-shell,.reference-hero,.reference-hero .social-world.world-stage{backgr
 .world-stage .map-zoom{border-radius:50%!important;background:#ffffff13!important;box-shadow:0 0 26px #ffffff12!important}
 @media(max-width:780px){.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene,.friend-village-map{border-radius:22px!important}}
 
-/* Keep the opening scene spacious without letting it crowd the rest of the page. */
+/* Keep the opening scene visible before scrolling while the sidebar remains available. */
+html body .sidebar{padding-top:18px!important}
+html body .sidebar .world-chip{margin:16px 0 20px!important}
 html body .main>.view{width:100%!important;max-width:1120px!important;margin-inline:auto!important}
-html body #view-today .reference-hero{height:min(76svh,720px)!important;min-height:460px!important}
+html body #view-today.view{padding-top:0!important}
+html body #view-today>.reference-hero{height:100svh!important;min-height:0!important;margin-top:-68px!important}
 html body:is(.theme-model1,.theme-model2) #view-today .hero-copy{top:auto!important;bottom:46px!important;left:clamp(24px,5vw,72px)!important;right:clamp(24px,5vw,72px)!important;transform:none!important;align-items:flex-end!important;justify-content:space-between!important;gap:20px!important}
 html body:is(.theme-model1,.theme-model2) #view-today .hero-copy strong{font-size:clamp(25px,3vw,40px)!important}
 html body:is(.theme-model1,.theme-model2) #view-today .hero-copy span{display:block!important;max-width:45%;font-size:clamp(13px,1.4vw,18px)!important;text-align:right}
 html body #view-today>.welcome-row{margin-top:clamp(28px,4vw,44px)!important;gap:24px}
 html body #view-today .daily-card-main{grid-template-columns:minmax(64px,78px) minmax(0,1fr) minmax(72px,88px)!important;gap:clamp(14px,2vw,24px)!important}
 @media(max-width:780px){
- html body #view-today .reference-hero{height:min(66svh,600px)!important;min-height:390px!important}
+ html body #view-today>.reference-hero{height:100svh!important;min-height:0!important;margin-top:0!important}
+ html body.reference-hero-open #view-today>.reference-hero{margin-top:0!important}
  html body:is(.theme-model1,.theme-model2) #view-today .hero-copy{left:20px!important;right:20px!important;bottom:42px!important;align-items:flex-start!important;flex-direction:column!important;gap:5px!important}
  html body:is(.theme-model1,.theme-model2) #view-today .hero-copy span{max-width:100%;text-align:left}
  html body #view-today>.welcome-row{margin-top:26px!important;align-items:flex-start}
@@ -195,14 +199,12 @@ html body #view-today .daily-card-main{grid-template-columns:minmax(64px,78px) m
  html body #view-today .growth{grid-column:2;justify-self:start}
 }
 @media(max-width:460px){
- html body #view-today .reference-hero{height:100svh!important;min-height:100svh!important}
- @media(max-width:780px){html body #view-today>.reference-hero{margin-top:-30px!important}html body.reference-hero-open #view-today>.reference-hero{margin-top:0!important}}
- @media(min-width:781px){
-   html body .main{width:calc(100% - 244px)!important;max-width:none!important;margin:0 0 0 244px!important}
-   html body .view{width:100%!important;max-width:clamp(1040px,76vw,1440px)!important}
-   html body .welcome-row,html body .daily-prompt-card,html body .daily-card,html body .world-heading,html body .thought-footer,html body .village-summary,html body .friend-village-map,html body .friend-village-bottom,html body .friend-list-section,html body .profile-world-card{max-width:min(100%,1240px)!important}
-   html body #view-today .reference-hero{left:calc(50% - 122px)!important}
-   html body #view-today .reference-hero .social-world.world-stage{max-width:none!important}
- }
  html body #view-today .daily-card-main{grid-template-columns:48px minmax(0,1fr)!important}
+}
+@media(min-width:781px){
+ html body .main{width:calc(100% - 244px)!important;max-width:none!important;margin:0 0 0 244px!important}
+ html body .view{width:100%!important;max-width:clamp(1040px,76vw,1440px)!important}
+ html body .welcome-row,html body .daily-prompt-card,html body .daily-card,html body .world-heading,html body .thought-footer,html body .village-summary,html body .friend-village-map,html body .friend-village-bottom,html body .friend-list-section,html body .profile-world-card{max-width:min(100%,1240px)!important}
+ html body #view-today>.reference-hero{left:calc(50% - 122px)!important}
+ html body #view-today>.reference-hero .social-world.world-stage{max-width:none!important}
 }
