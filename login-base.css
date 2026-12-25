@@ -5,6 +5,10 @@ button,input,textarea,select{font:inherit}
 .login-card form{display:grid;gap:14px}
 .login-card label{display:grid;gap:6px}
 .login-card input{width:100%;font-size:10.6px}
+.login-card label.remember-row{display:flex!important;align-items:center;gap:10px}
+.login-card label.remember-row input[type="hidden"]{display:none}
+.login-card label.remember-row input[type="checkbox"]{width:18px;flex:0 0 18px;margin:0}
+.login-card label.remember-row span{display:block}
 .login-submit{font-size:9.5px}
 .form-toggle,.back-home{display:block;margin:17px auto 0;text-align:center}
 .recovery-link{margin-top:9px!important}

@@ -32,7 +32,7 @@ function compressed(req,res,status,headers,body){let stream=compressor(req,heade
 function asset(req,res,file,type,cache){let versioned=new URL(req.url,'http://localhost').searchParams.has('v'),headers={'Content-Type':type,'Cache-Control':cache|| (versioned?'public, max-age=31536000, immutable':'public, max-age=300'),'X-Content-Type-Options':'nosniff'},stream=compressor(req,headers);res.writeHead(200,headers);let source=fs.createReadStream(path.join(ROOT,file));if(stream){source.pipe(stream).pipe(res);return}source.pipe(res)}
 function html(req,res,file){
  let body=fs.readFileSync(path.join(ROOT,file),'utf8');
- if(file==='login.html')body=body.replace(/<link rel="stylesheet" href="\/style\.css\?v=[^"]+">/,'<link rel="stylesheet" href="/login-base.css?v=login-light-20261225b">');
+ if(file==='login.html')body=body.replace(/<link rel="stylesheet" href="\/style\.css\?v=[^"]+">/,'<link rel="stylesheet" href="/login-base.css?v=login-light-20261225c">');
  if(!body.includes('space-theme.css'))body=body.replace('</head>','<link rel="stylesheet" href="/space-theme.css?v=slim-20261221"></head>');
  compressed(req,res,200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'same-origin','Content-Security-Policy':"default-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net data:; script-src 'self'; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'"},body)
 }
