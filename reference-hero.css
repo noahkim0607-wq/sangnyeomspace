@@ -179,8 +179,9 @@ body,.app-shell,.reference-hero,.reference-hero .social-world.world-stage{backgr
 @media(max-width:780px){.daily-card,.daily-prompt-card,.thought-card,.highlight-card,.public-thought,.friend-thought-card,.profile-world-card,.upload-card,.admin-feature-card,.admin-tool-card,.friend-requests-card,.village-summary,.friend-village-bottom,.village-board,.room-house,.profile-thought-block,.profile-stats-grid>div,.modal,.room-interior,.room-scene,.friend-village-map{border-radius:22px!important}}
 
 /* Keep the opening scene visible before scrolling while the sidebar remains available. */
-html body .sidebar{padding-top:18px!important}
-html body .sidebar>.side-label{margin:14px 0 10px 9px!important}
+html body .sidebar{padding-top:12px!important}
+html body .sidebar>.brand{margin-bottom:6px!important}
+html body .sidebar>.side-label{margin:3px 0 5px 9px!important}
 html body .sidebar>.world-chip{margin:18px 0 0!important}
 html body .main>.view{width:100%!important;max-width:1120px!important;margin-inline:auto!important}
 html body #view-today.view{padding-top:0!important}
